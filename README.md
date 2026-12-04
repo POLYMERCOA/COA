@@ -4,7 +4,7 @@
 
 Live site: **https://polymercoa.github.io/COA/**
 
-This repository publishes 16 certificate-of-analysis (COA) documents from Shandong Polymer International Trade Co., Ltd.. Each certificate is available as the original PDF, a page-one preview, and a crawlable HTML transcript. The site is static, has no login or paywall, and is designed for search engines, accessibility tools and language-model crawlers.
+This repository publishes 16 certificate-of-analysis (COA) documents from Shandong Polymer International Trade Co., Ltd. Each certificate is available as the original PDF, a page-one preview, and a crawlable HTML transcript. The site is static, has no login or paywall, and is designed for search engines, accessibility tools and language-model crawlers.
 
 > **For laboratory research use only.** Not for human or veterinary use. See [Research use only](https://polymercoa.github.io/COA/#research-use).
 
@@ -69,4 +69,4 @@ The PDF is the authoritative document. The HTML transcript is generated from the
 - Address: Environmental Protection Science and Technology Park, High-Tech Zone, Jinan City, Shandong Province, China
 - Official supplier site: [https://vivalr.com/](https://vivalr.com/)
 
-© 2026 Shandong Polymer International Trade Co., Ltd.. All rights reserved. Site content is published for research documentation and verification; the documents are not medical advice or an authorization for human or veterinary use.
+© 2026 Shandong Polymer International Trade Co., Ltd. All rights reserved. Site content is published for research documentation and verification; the documents are not medical advice or an authorization for human or veterinary use.
