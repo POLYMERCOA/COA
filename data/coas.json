@@ -1,0 +1,1803 @@
+[
+  {
+    "product_name": "Semaglutide",
+    "brand": "POLYMER",
+    "cas": "910463-68-2",
+    "batch": "2026090801",
+    "formula": "C187H291N45O59",
+    "manufacturing_date": "2026/09/08",
+    "mw": "4113.58 g/mol (Free Base)",
+    "analysis_date": "2026/09/09",
+    "physical_form": "Lyophilized Powder",
+    "retest_date": "2026/09/10",
+    "storage": "−20°C, desiccated, protected from light",
+    "packaging": "Sealed Glass Vial / Bulk Bottle",
+    "document_no": "COA-SEM-20260910",
+    "release_status": "Batch Analytical Release",
+    "intended_use": "This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.",
+    "handling": "Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.",
+    "approval": "Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager",
+    "tests": [
+      {
+        "item": "Appearance",
+        "method": "Visual Inspection",
+        "specification": "White to off-white lyophilized powder",
+        "result": "White lyophilized powder",
+        "status": "PASS"
+      },
+      {
+        "item": "Solubility",
+        "method": "Visual / Dissolution",
+        "specification": "Clear, colorless solution in sterile water or PBS (pH 7.4)",
+        "result": "Clear, colorless solution",
+        "status": "PASS"
+      },
+      {
+        "item": "Identification (MS)",
+        "method": "ESI-MS / LC-MS",
+        "specification": "Consistent with theoretical M.W. (4113.58 ± 1.0 Da)",
+        "result": "4113.7 Da (Conforms)",
+        "status": "PASS"
+      },
+      {
+        "item": "Purity (HPLC)",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≥ 99.0%",
+        "result": "99.41%",
+        "status": "PASS"
+      },
+      {
+        "item": "Single Largest Impurity",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≤ 0.5%",
+        "result": "0.21%",
+        "status": "PASS"
+      },
+      {
+        "item": "Water Content",
+        "method": "Karl Fischer Titration",
+        "specification": "≤ 5.0%",
+        "result": "2.4%",
+        "status": "PASS"
+      },
+      {
+        "item": "Counter-Ion (TFA)",
+        "method": "Ion Chromatography / HPLC",
+        "specification": "≤ 10.0% (or Acetate Form per Lot)",
+        "result": "4.2% TFA",
+        "status": "PASS"
+      },
+      {
+        "item": "Peptide Content",
+        "method": "Elemental Analysis (N%)",
+        "specification": "≥ 80.0%",
+        "result": "87.8%",
+        "status": "PASS"
+      },
+      {
+        "item": "Bacterial Endotoxins",
+        "method": "LAL Gel-Clot / Kinetic",
+        "specification": "< 5.0 EU/mg",
+        "result": "< 1.0 EU/mg",
+        "status": "PASS"
+      }
+    ],
+    "page_count": 1,
+    "slug": "semaglutide",
+    "short": "Semaglutide",
+    "aliases": [
+      "Semaglutide",
+      "GLP-1 semaglutide"
+    ],
+    "mechanism": "GLP-1 receptor agonist",
+    "category": "Incretin & amylin",
+    "tags": [
+      "GLP-1",
+      "metabolic"
+    ],
+    "description": "A long-acting GLP-1 receptor agonist and one of the most widely used reference comparators in incretin research. The certificate records RP-HPLC purity, MS identity, water content, TFA counter-ion, peptide content and endotoxins.",
+    "source_file": "Semaglutide Certificate of Analysis (COA).pdf",
+    "purity": "99.41%",
+    "purity_method": "RP-HPLC (214 nm)",
+    "pass_count": 9,
+    "test_count": 9,
+    "status_summary": "9/9 PASS",
+    "url_path": "/coa/semaglutide/",
+    "pdf_path": "/pdf/semaglutide-coa.pdf",
+    "preview_path": "/assets/img/coa-previews/semaglutide.webp",
+    "og_path": "/assets/og/semaglutide.jpg",
+    "date_display": "2026-09-09",
+    "preview_width": 1100,
+    "preview_height": 1556
+  },
+  {
+    "product_name": "Tirzepatide (LY3298176)",
+    "brand": "POLYMER",
+    "cas": "2023788-19-2",
+    "batch": "2026091401",
+    "formula": "C225H348N48O68",
+    "manufacturing_date": "2026/09/14",
+    "mw": "4813.45 g/mol (Free Base)",
+    "analysis_date": "2026/09/15",
+    "physical_form": "Lyophilized Powder",
+    "retest_date": "2026/09/16",
+    "storage": "−20°C, desiccated, protected from light",
+    "packaging": "Sealed Glass Vial / Bulk Bottle",
+    "document_no": "COA-TIR-20260916",
+    "release_status": "Batch Analytical Release",
+    "intended_use": "This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.",
+    "handling": "Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.",
+    "approval": "Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager",
+    "tests": [
+      {
+        "item": "Appearance",
+        "method": "Visual Inspection",
+        "specification": "White to off-white lyophilized powder",
+        "result": "White lyophilized powder",
+        "status": "PASS"
+      },
+      {
+        "item": "Solubility",
+        "method": "Visual / Dissolution",
+        "specification": "Clear, colorless solution in sterile water or DMSO",
+        "result": "Clear, colorless solution",
+        "status": "PASS"
+      },
+      {
+        "item": "Identification (MS)",
+        "method": "ESI-MS / LC-MS",
+        "specification": "Consistent with theoretical M.W. (4813.45 ± 1.0 Da)",
+        "result": "4813.6 Da (Conforms)",
+        "status": "PASS"
+      },
+      {
+        "item": "Purity (HPLC)",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≥ 99.0%",
+        "result": "99.38%",
+        "status": "PASS"
+      },
+      {
+        "item": "Single Largest Impurity",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≤ 0.5%",
+        "result": "0.19%",
+        "status": "PASS"
+      },
+      {
+        "item": "Water Content",
+        "method": "Karl Fischer Titration",
+        "specification": "≤ 5.0%",
+        "result": "2.6%",
+        "status": "PASS"
+      },
+      {
+        "item": "Counter-Ion (TFA)",
+        "method": "Ion Chromatography / HPLC",
+        "specification": "≤ 10.0% (or Acetate Form per Lot)",
+        "result": "4.5% TFA",
+        "status": "PASS"
+      },
+      {
+        "item": "Peptide Content",
+        "method": "Elemental Analysis (N%)",
+        "specification": "≥ 80.0%",
+        "result": "86.9%",
+        "status": "PASS"
+      },
+      {
+        "item": "Bacterial Endotoxins",
+        "method": "LAL Gel-Clot / Kinetic",
+        "specification": "< 5.0 EU/mg",
+        "result": "< 1.0 EU/mg",
+        "status": "PASS"
+      }
+    ],
+    "page_count": 1,
+    "slug": "tirzepatide",
+    "short": "Tirzepatide",
+    "aliases": [
+      "Tirzepatide",
+      "LY3298176",
+      "LY-3298176"
+    ],
+    "mechanism": "GIP / GLP-1 receptor agonist",
+    "category": "Incretin & amylin",
+    "tags": [
+      "GIP",
+      "GLP-1",
+      "metabolic"
+    ],
+    "description": "A dual GIP and GLP-1 receptor agonist used as a reference comparator in incretin and metabolic research. Release testing includes RP-HPLC purity, MS identity, water content, TFA counter-ion, peptide content and endotoxins.",
+    "source_file": "Tirzepatide Certificate of Analysis (COA).pdf",
+    "purity": "99.38%",
+    "purity_method": "RP-HPLC (214 nm)",
+    "pass_count": 9,
+    "test_count": 9,
+    "status_summary": "9/9 PASS",
+    "url_path": "/coa/tirzepatide/",
+    "pdf_path": "/pdf/tirzepatide-coa.pdf",
+    "preview_path": "/assets/img/coa-previews/tirzepatide.webp",
+    "og_path": "/assets/og/tirzepatide.jpg",
+    "date_display": "2026-09-15",
+    "preview_width": 1100,
+    "preview_height": 1556
+  },
+  {
+    "product_name": "Retatrutide (LY3437943)",
+    "brand": "POLYMER",
+    "cas": "2381089-83-2",
+    "batch": "2026100101",
+    "formula": "C221H342N46O68",
+    "manufacturing_date": "2026/10/01",
+    "mw": "4731.33 g/mol (Free Base)",
+    "analysis_date": "2026/10/05",
+    "physical_form": "Lyophilized Powder",
+    "retest_date": "2026/10/06",
+    "storage": "−20 °C, desiccated, protected from light",
+    "packaging": "Sealed Vial / Bulk Bottle",
+    "document_no": "COA-RET-20261006",
+    "release_status": "Representative / Batch COA",
+    "intended_use": "This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.",
+    "handling": "Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.",
+    "approval": "Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager",
+    "tests": [
+      {
+        "item": "Appearance",
+        "method": "Visual Inspection",
+        "specification": "White to off-white lyophilized powder",
+        "result": "White lyophilized powder",
+        "status": "PASS"
+      },
+      {
+        "item": "Solubility",
+        "method": "Visual / Dissolution",
+        "specification": "Clear, colorless solution in sterile water or DMSO",
+        "result": "Clear, colorless solution",
+        "status": "PASS"
+      },
+      {
+        "item": "Identification (MS)",
+        "method": "ESI-MS / LC-MS",
+        "specification": "Consistent with theoretical molecular weight (4731.33 ± 1.0 Da)",
+        "result": "4731.4 Da (Conforms)",
+        "status": "PASS"
+      },
+      {
+        "item": "Purity (HPLC)",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≥ 99.0%",
+        "result": "99.32%",
+        "status": "PASS"
+      },
+      {
+        "item": "Single Largest Impurity",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≤ 0.5%",
+        "result": "0.24%",
+        "status": "PASS"
+      },
+      {
+        "item": "Water Content",
+        "method": "Karl Fischer Titration",
+        "specification": "≤ 5.0%",
+        "result": "2.8%",
+        "status": "PASS"
+      },
+      {
+        "item": "Counter-Ion (TFA)",
+        "method": "Ion Chromatography / HPLC",
+        "specification": "≤ 10.0% (or Acetate Form per Lot)",
+        "result": "4.6% TFA",
+        "status": "PASS"
+      },
+      {
+        "item": "Peptide Content",
+        "method": "Elemental Analysis (N%)",
+        "specification": "≥ 80.0%",
+        "result": "86.5%",
+        "status": "PASS"
+      },
+      {
+        "item": "Bacterial Endotoxins",
+        "method": "LAL Gel-Clot / Kinetic",
+        "specification": "< 5.0 EU/mg",
+        "result": "< 1.0 EU/mg",
+        "status": "PASS"
+      }
+    ],
+    "page_count": 2,
+    "slug": "retatrutide",
+    "short": "Retatrutide",
+    "aliases": [
+      "Retatrutide",
+      "LY3437943",
+      "LY-3437943"
+    ],
+    "mechanism": "GIP / GLP-1 / glucagon receptor agonist",
+    "category": "Incretin & amylin",
+    "tags": [
+      "GIP",
+      "GLP-1",
+      "glucagon",
+      "metabolic"
+    ],
+    "description": "A triple GIP, GLP-1 and glucagon receptor agonist used in next-generation incretin research. This document is issued as a representative / batch COA; it records RP-HPLC purity, MS identity, water content, TFA counter-ion, peptide content and endotoxins.",
+    "source_file": "Retatrutide Certificate of Analysis (COA).pdf",
+    "purity": "99.32%",
+    "purity_method": "RP-HPLC (214 nm)",
+    "pass_count": 9,
+    "test_count": 9,
+    "status_summary": "9/9 PASS",
+    "url_path": "/coa/retatrutide/",
+    "pdf_path": "/pdf/retatrutide-coa.pdf",
+    "preview_path": "/assets/img/coa-previews/retatrutide.webp",
+    "og_path": "/assets/og/retatrutide.jpg",
+    "date_display": "2026-10-05",
+    "preview_width": 1100,
+    "preview_height": 1556
+  },
+  {
+    "product_name": "Cagrilintide (AM833)",
+    "brand": "POLYMER",
+    "cas": "1415456-99-3",
+    "batch": "2026102601",
+    "formula": "C194H312N54O59S2",
+    "manufacturing_date": "2026/10/26",
+    "mw": "4409.02 g/mol (Free Base)",
+    "analysis_date": "2026/10/27",
+    "physical_form": "Lyophilized Powder",
+    "retest_date": "2026/10/28",
+    "storage": "−20°C, desiccated, protected from light",
+    "packaging": "Sealed Glass Vial / Bulk Bottle",
+    "document_no": "COA-CAG-20261028",
+    "release_status": "Batch Analytical Release",
+    "intended_use": "This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.",
+    "handling": "Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.",
+    "approval": "Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager",
+    "tests": [
+      {
+        "item": "Appearance",
+        "method": "Visual Inspection",
+        "specification": "White to off-white lyophilized powder",
+        "result": "White lyophilized powder",
+        "status": "PASS"
+      },
+      {
+        "item": "Solubility",
+        "method": "Visual / Dissolution",
+        "specification": "Clear, colorless solution in sterile water or DMSO",
+        "result": "Clear, colorless solution",
+        "status": "PASS"
+      },
+      {
+        "item": "Identification (MS)",
+        "method": "ESI-MS / LC-MS",
+        "specification": "Consistent with theoretical M.W. (4409.02 ± 1.0 Da)",
+        "result": "4409.2 Da (Conforms)",
+        "status": "PASS"
+      },
+      {
+        "item": "Purity (HPLC)",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≥ 99.0%",
+        "result": "99.29%",
+        "status": "PASS"
+      },
+      {
+        "item": "Single Largest Impurity",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≤ 0.5%",
+        "result": "0.24%",
+        "status": "PASS"
+      },
+      {
+        "item": "Water Content",
+        "method": "Karl Fischer Titration",
+        "specification": "≤ 5.0%",
+        "result": "2.8%",
+        "status": "PASS"
+      },
+      {
+        "item": "Counter-Ion (TFA)",
+        "method": "Ion Chromatography / HPLC",
+        "specification": "≤ 10.0% (or Acetate Form per Lot)",
+        "result": "4.5% TFA",
+        "status": "PASS"
+      },
+      {
+        "item": "Peptide Content",
+        "method": "Elemental Analysis (N%)",
+        "specification": "≥ 80.0%",
+        "result": "86.3%",
+        "status": "PASS"
+      },
+      {
+        "item": "Bacterial Endotoxins",
+        "method": "LAL Gel-Clot / Kinetic",
+        "specification": "< 5.0 EU/mg",
+        "result": "< 1.0 EU/mg",
+        "status": "PASS"
+      }
+    ],
+    "page_count": 1,
+    "slug": "cagrilintide",
+    "short": "Cagrilintide",
+    "aliases": [
+      "Cagrilintide",
+      "AM833",
+      "AM-833"
+    ],
+    "mechanism": "Amylin receptor agonist",
+    "category": "Incretin & amylin",
+    "tags": [
+      "amylin",
+      "metabolic"
+    ],
+    "description": "A long-acting amylin receptor agonist studied as a satiety-hormone comparator and in combination with GLP-1 receptor agonists. This batch was released against RP-HPLC purity, MS identity, water content, counter-ion, peptide content and endotoxins.",
+    "source_file": "Cagrilintide Certificate of Analysis (COA).pdf",
+    "purity": "99.29%",
+    "purity_method": "RP-HPLC (214 nm)",
+    "pass_count": 9,
+    "test_count": 9,
+    "status_summary": "9/9 PASS",
+    "url_path": "/coa/cagrilintide/",
+    "pdf_path": "/pdf/cagrilintide-coa.pdf",
+    "preview_path": "/assets/img/coa-previews/cagrilintide.webp",
+    "og_path": "/assets/og/cagrilintide.jpg",
+    "date_display": "2026-10-27",
+    "preview_width": 1100,
+    "preview_height": 1556
+  },
+  {
+    "product_name": "Mazdutide (IBI362 / LY3305677)",
+    "brand": "POLYMER",
+    "cas": "2259884-03-0",
+    "batch": "2026100501",
+    "formula": "C210H322N46O67",
+    "manufacturing_date": "2026/10/05",
+    "mw": "4563.06 g/mol (Free Base)",
+    "analysis_date": "2026/10/06",
+    "physical_form": "Lyophilized Powder",
+    "retest_date": "2026/10/07",
+    "storage": "−20°C, desiccated, protected from light",
+    "packaging": "Sealed Glass Vial / Bulk Bottle",
+    "document_no": "COA-MAZ-20261007",
+    "release_status": "Batch Analytical Release",
+    "intended_use": "This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.",
+    "handling": "Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.",
+    "approval": "Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager",
+    "tests": [
+      {
+        "item": "Appearance",
+        "method": "Visual Inspection",
+        "specification": "White to off-white lyophilized powder",
+        "result": "White lyophilized powder",
+        "status": "PASS"
+      },
+      {
+        "item": "Solubility",
+        "method": "Visual / Dissolution",
+        "specification": "Clear, colorless solution in sterile water or DMSO",
+        "result": "Clear, colorless solution",
+        "status": "PASS"
+      },
+      {
+        "item": "Identification (MS)",
+        "method": "ESI-MS / LC-MS",
+        "specification": "Consistent with theoretical M.W. (4563.06 ± 1.0 Da)",
+        "result": "4563.2 Da (Conforms)",
+        "status": "PASS"
+      },
+      {
+        "item": "Purity (HPLC)",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≥ 99.0%",
+        "result": "99.31%",
+        "status": "PASS"
+      },
+      {
+        "item": "Single Largest Impurity",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≤ 0.5%",
+        "result": "0.25%",
+        "status": "PASS"
+      },
+      {
+        "item": "Water Content",
+        "method": "Karl Fischer Titration",
+        "specification": "≤ 5.0%",
+        "result": "2.7%",
+        "status": "PASS"
+      },
+      {
+        "item": "Counter-Ion (TFA)",
+        "method": "Ion Chromatography / HPLC",
+        "specification": "≤ 10.0% (or Acetate Form per Lot)",
+        "result": "4.4% TFA",
+        "status": "PASS"
+      },
+      {
+        "item": "Peptide Content",
+        "method": "Elemental Analysis (N%)",
+        "specification": "≥ 80.0%",
+        "result": "86.4%",
+        "status": "PASS"
+      },
+      {
+        "item": "Bacterial Endotoxins",
+        "method": "LAL Gel-Clot / Kinetic",
+        "specification": "< 5.0 EU/mg",
+        "result": "< 1.0 EU/mg",
+        "status": "PASS"
+      }
+    ],
+    "page_count": 1,
+    "slug": "mazdutide",
+    "short": "Mazdutide",
+    "aliases": [
+      "Mazdutide",
+      "IBI362",
+      "LY3305677"
+    ],
+    "mechanism": "GLP-1 / glucagon receptor agonist",
+    "category": "Incretin & amylin",
+    "tags": [
+      "GLP-1",
+      "glucagon",
+      "metabolic"
+    ],
+    "description": "A dual GLP-1 and glucagon receptor agonist used in metabolic and incretin research. The batch record includes RP-HPLC purity, MS identity, water content, TFA counter-ion, peptide content and endotoxin results.",
+    "source_file": "Mazdutide Certificate of Analysis (COA).pdf",
+    "purity": "99.31%",
+    "purity_method": "RP-HPLC (214 nm)",
+    "pass_count": 9,
+    "test_count": 9,
+    "status_summary": "9/9 PASS",
+    "url_path": "/coa/mazdutide/",
+    "pdf_path": "/pdf/mazdutide-coa.pdf",
+    "preview_path": "/assets/img/coa-previews/mazdutide.webp",
+    "og_path": "/assets/og/mazdutide.jpg",
+    "date_display": "2026-10-06",
+    "preview_width": 1100,
+    "preview_height": 1556
+  },
+  {
+    "product_name": "Survodutide (BI 456906)",
+    "brand": "POLYMER",
+    "cas": "2805997-46-8",
+    "batch": "2026092201",
+    "formula": "C192H289N47O61",
+    "manufacturing_date": "2026/09/22",
+    "mw": "4231.68 g/mol (Free Base)",
+    "analysis_date": "2026/09/23",
+    "physical_form": "Lyophilized Powder",
+    "retest_date": "2026/09/24",
+    "storage": "−20°C, desiccated, protected from light",
+    "packaging": "Sealed Glass Vial / Bulk Bottle",
+    "document_no": "COA-SUR-20260924",
+    "release_status": "Batch Analytical Release",
+    "intended_use": "This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.",
+    "handling": "Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.",
+    "approval": "Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager",
+    "tests": [
+      {
+        "item": "Appearance",
+        "method": "Visual Inspection",
+        "specification": "White to off-white lyophilized powder",
+        "result": "White lyophilized powder",
+        "status": "PASS"
+      },
+      {
+        "item": "Solubility",
+        "method": "Visual / Dissolution",
+        "specification": "Clear, colorless solution in sterile water or DMSO",
+        "result": "Clear, colorless solution",
+        "status": "PASS"
+      },
+      {
+        "item": "Identification (MS)",
+        "method": "ESI-MS / LC-MS",
+        "specification": "Consistent with theoretical M.W. (4231.68 ± 1.0 Da)",
+        "result": "4231.8 Da (Conforms)",
+        "status": "PASS"
+      },
+      {
+        "item": "Purity (HPLC)",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≥ 99.0%",
+        "result": "99.27%",
+        "status": "PASS"
+      },
+      {
+        "item": "Single Largest Impurity",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≤ 0.5%",
+        "result": "0.26%",
+        "status": "PASS"
+      },
+      {
+        "item": "Water Content",
+        "method": "Karl Fischer Titration",
+        "specification": "≤ 5.0%",
+        "result": "2.9%",
+        "status": "PASS"
+      },
+      {
+        "item": "Counter-Ion (TFA)",
+        "method": "Ion Chromatography / HPLC",
+        "specification": "≤ 10.0% (or Acetate Form per Lot)",
+        "result": "4.8% TFA",
+        "status": "PASS"
+      },
+      {
+        "item": "Peptide Content",
+        "method": "Elemental Analysis (N%)",
+        "specification": "≥ 80.0%",
+        "result": "86.1%",
+        "status": "PASS"
+      },
+      {
+        "item": "Bacterial Endotoxins",
+        "method": "LAL Gel-Clot / Kinetic",
+        "specification": "< 5.0 EU/mg",
+        "result": "< 1.0 EU/mg",
+        "status": "PASS"
+      }
+    ],
+    "page_count": 1,
+    "slug": "survodutide",
+    "short": "Survodutide",
+    "aliases": [
+      "Survodutide",
+      "BI 456906",
+      "BI-456906"
+    ],
+    "mechanism": "GLP-1 / glucagon receptor agonist",
+    "category": "Incretin & amylin",
+    "tags": [
+      "GLP-1",
+      "glucagon",
+      "metabolic"
+    ],
+    "description": "A dual GLP-1 and glucagon receptor agonist used in metabolic research. This batch is documented by RP-HPLC purity, MS identity, water content, TFA counter-ion, peptide content and endotoxin testing.",
+    "source_file": "Survodutide Certificate of Analysis (COA).pdf",
+    "purity": "99.27%",
+    "purity_method": "RP-HPLC (214 nm)",
+    "pass_count": 9,
+    "test_count": 9,
+    "status_summary": "9/9 PASS",
+    "url_path": "/coa/survodutide/",
+    "pdf_path": "/pdf/survodutide-coa.pdf",
+    "preview_path": "/assets/img/coa-previews/survodutide.webp",
+    "og_path": "/assets/og/survodutide.jpg",
+    "date_display": "2026-09-23",
+    "preview_width": 1100,
+    "preview_height": 1556
+  },
+  {
+    "product_name": "Dulaglutide (LY2189265)",
+    "brand": "POLYMER",
+    "cas": "923950-08-7",
+    "batch": "2026101201",
+    "formula": "C2646H4044N704O836S18",
+    "manufacturing_date": "2026/10/12",
+    "mw": "59669.81 g/mol (Homodimer)",
+    "analysis_date": "2026/10/13",
+    "physical_form": "Lyophilized Powder",
+    "retest_date": "2026/10/14",
+    "storage": "−20°C, desiccated, protected from light",
+    "packaging": "Sealed Glass Vial / Bulk Bottle",
+    "document_no": "COA-DUL-20261014",
+    "release_status": "Batch Analytical Release",
+    "intended_use": "This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.",
+    "handling": "Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening. Avoid vigorous vortexing to preserve dimeric fusion protein integrity. Store long-term at −20°C or below.",
+    "approval": "Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager",
+    "tests": [
+      {
+        "item": "Appearance",
+        "method": "Visual Inspection",
+        "specification": "White to off-white lyophilized powder",
+        "result": "White lyophilized powder",
+        "status": "PASS"
+      },
+      {
+        "item": "Solubility",
+        "method": "Visual / Dissolution",
+        "specification": "Clear, colorless solution in sterile water or buffer (pH 6.5)",
+        "result": "Clear, colorless solution",
+        "status": "PASS"
+      },
+      {
+        "item": "Identification (MS)",
+        "method": "LC-ESI-TOF-MS",
+        "specification": "Consistent with theoretical M.W. (~59.67 kDa)",
+        "result": "59671.2 Da (Conforms)",
+        "status": "PASS"
+      },
+      {
+        "item": "Purity (SEC-HPLC)",
+        "method": "SEC-HPLC (280 nm)",
+        "specification": "≥ 98.0%",
+        "result": "99.12%",
+        "status": "PASS"
+      },
+      {
+        "item": "High M.W. Aggregates",
+        "method": "SEC-HPLC (280 nm)",
+        "specification": "≤ 1.0%",
+        "result": "0.34%",
+        "status": "PASS"
+      },
+      {
+        "item": "Water Content",
+        "method": "Karl Fischer Titration",
+        "specification": "≤ 5.0%",
+        "result": "2.9%",
+        "status": "PASS"
+      },
+      {
+        "item": "pH (Reconstituted)",
+        "method": "Potentiometry",
+        "specification": "6.0 – 7.0",
+        "result": "6.5",
+        "status": "PASS"
+      },
+      {
+        "item": "Protein Content",
+        "method": "UV Spectrophotometry (280 nm)",
+        "specification": "≥ 80.0%",
+        "result": "85.7%",
+        "status": "PASS"
+      },
+      {
+        "item": "Bacterial Endotoxins",
+        "method": "LAL Gel-Clot / Kinetic",
+        "specification": "< 5.0 EU/mg",
+        "result": "< 1.0 EU/mg",
+        "status": "PASS"
+      }
+    ],
+    "page_count": 1,
+    "slug": "dulaglutide",
+    "short": "Dulaglutide",
+    "aliases": [
+      "Dulaglutide",
+      "LY2189265",
+      "LY-2189265"
+    ],
+    "mechanism": "Long-acting GLP-1 receptor agonist",
+    "category": "Incretin & amylin",
+    "tags": [
+      "GLP-1",
+      "Fc fusion",
+      "metabolic"
+    ],
+    "description": "A long-acting GLP-1 receptor agonist supplied as a recombinant Fc-fusion homodimer. Because of its size, identity is confirmed by LC-ESI-TOF-MS and purity by SEC-HPLC rather than the RP-HPLC method used for smaller peptides.",
+    "source_file": "Dulaglutide Certificate of Analysis (COA).pdf",
+    "purity": "99.12%",
+    "purity_method": "SEC-HPLC (280 nm)",
+    "pass_count": 9,
+    "test_count": 9,
+    "status_summary": "9/9 PASS",
+    "url_path": "/coa/dulaglutide/",
+    "pdf_path": "/pdf/dulaglutide-coa.pdf",
+    "preview_path": "/assets/img/coa-previews/dulaglutide.webp",
+    "og_path": "/assets/og/dulaglutide.jpg",
+    "date_display": "2026-10-13",
+    "preview_width": 1100,
+    "preview_height": 1556
+  },
+  {
+    "product_name": "Liraglutide (NN2211)",
+    "brand": "POLYMER",
+    "cas": "204656-20-2",
+    "batch": "2026101901",
+    "formula": "C172H265N43O51",
+    "manufacturing_date": "2026/10/19",
+    "mw": "3751.20 g/mol (Free Base)",
+    "analysis_date": "2026/10/20",
+    "physical_form": "Lyophilized Powder",
+    "retest_date": "2026/10/21",
+    "storage": "−20°C, desiccated, protected from light",
+    "packaging": "Sealed Glass Vial / Bulk Bottle",
+    "document_no": "COA-LIR-20261021",
+    "release_status": "Batch Analytical Release",
+    "intended_use": "This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.",
+    "handling": "Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.",
+    "approval": "Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager",
+    "tests": [
+      {
+        "item": "Appearance",
+        "method": "Visual Inspection",
+        "specification": "White to off-white lyophilized powder",
+        "result": "White lyophilized powder",
+        "status": "PASS"
+      },
+      {
+        "item": "Solubility",
+        "method": "Visual / Dissolution",
+        "specification": "Clear, colorless solution in sterile water or slightly alkaline buffer",
+        "result": "Clear, colorless solution",
+        "status": "PASS"
+      },
+      {
+        "item": "Identification (MS)",
+        "method": "ESI-MS / LC-MS",
+        "specification": "Consistent with theoretical M.W. (3751.20 ± 1.0 Da)",
+        "result": "3751.3 Da (Conforms)",
+        "status": "PASS"
+      },
+      {
+        "item": "Purity (HPLC)",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≥ 99.0%",
+        "result": "99.45%",
+        "status": "PASS"
+      },
+      {
+        "item": "Single Largest Impurity",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≤ 0.5%",
+        "result": "0.18%",
+        "status": "PASS"
+      },
+      {
+        "item": "Water Content",
+        "method": "Karl Fischer Titration",
+        "specification": "≤ 5.0%",
+        "result": "2.5%",
+        "status": "PASS"
+      },
+      {
+        "item": "Counter-Ion (TFA)",
+        "method": "Ion Chromatography / HPLC",
+        "specification": "≤ 10.0% (or Acetate Form per Lot)",
+        "result": "4.1% TFA",
+        "status": "PASS"
+      },
+      {
+        "item": "Peptide Content",
+        "method": "Elemental Analysis (N%)",
+        "specification": "≥ 80.0%",
+        "result": "88.2%",
+        "status": "PASS"
+      },
+      {
+        "item": "Bacterial Endotoxins",
+        "method": "LAL Gel-Clot / Kinetic",
+        "specification": "< 5.0 EU/mg",
+        "result": "< 1.0 EU/mg",
+        "status": "PASS"
+      }
+    ],
+    "page_count": 1,
+    "slug": "liraglutide",
+    "short": "Liraglutide",
+    "aliases": [
+      "Liraglutide",
+      "NN2211",
+      "NN-2211"
+    ],
+    "mechanism": "GLP-1 receptor agonist",
+    "category": "Incretin & amylin",
+    "tags": [
+      "GLP-1",
+      "metabolic"
+    ],
+    "description": "A long-acting GLP-1 receptor agonist widely used as a reference comparator in incretin research. This batch is documented by RP-HPLC purity, MS identity, water content, TFA counter-ion, peptide content and endotoxin testing.",
+    "source_file": "Liraglutide Certificate of Analysis (COA).pdf",
+    "purity": "99.45%",
+    "purity_method": "RP-HPLC (214 nm)",
+    "pass_count": 9,
+    "test_count": 9,
+    "status_summary": "9/9 PASS",
+    "url_path": "/coa/liraglutide/",
+    "pdf_path": "/pdf/liraglutide-coa.pdf",
+    "preview_path": "/assets/img/coa-previews/liraglutide.webp",
+    "og_path": "/assets/og/liraglutide.jpg",
+    "date_display": "2026-10-20",
+    "preview_width": 1100,
+    "preview_height": 1556
+  },
+  {
+    "product_name": "AOD9604 (hGH Fragment 177–191)",
+    "brand": "POLYMER",
+    "cas": "221231-10-3",
+    "batch": "2026112001",
+    "formula": "C78H123N23O23S2",
+    "manufacturing_date": "2026/11/20",
+    "mw": "1815.12 g/mol (Free Base)",
+    "analysis_date": "2026/11/21",
+    "physical_form": "Lyophilized Powder",
+    "retest_date": "2026/11/22",
+    "storage": "−20°C, desiccated, protected from light",
+    "packaging": "Sealed Glass Vial / Bulk Bottle",
+    "document_no": "COA-AOD-20261122",
+    "release_status": "Batch Analytical Release",
+    "intended_use": "This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.",
+    "handling": "Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.",
+    "approval": "Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager",
+    "tests": [
+      {
+        "item": "Appearance",
+        "method": "Visual Inspection",
+        "specification": "White to off-white lyophilized powder",
+        "result": "White lyophilized powder",
+        "status": "PASS"
+      },
+      {
+        "item": "Solubility",
+        "method": "Visual / Dissolution",
+        "specification": "Clear, colorless solution in sterile water or dilute acetic acid",
+        "result": "Clear, colorless solution",
+        "status": "PASS"
+      },
+      {
+        "item": "Identification (MS)",
+        "method": "ESI-MS / LC-MS",
+        "specification": "Consistent with theoretical M.W. (1815.12 ± 1.0 Da)",
+        "result": "1815.3 Da (Conforms)",
+        "status": "PASS"
+      },
+      {
+        "item": "Purity (HPLC)",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≥ 99.0%",
+        "result": "99.43%",
+        "status": "PASS"
+      },
+      {
+        "item": "Single Largest Impurity",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≤ 0.5%",
+        "result": "0.18%",
+        "status": "PASS"
+      },
+      {
+        "item": "Water Content",
+        "method": "Karl Fischer Titration",
+        "specification": "≤ 5.0%",
+        "result": "2.4%",
+        "status": "PASS"
+      },
+      {
+        "item": "Counter-Ion (TFA)",
+        "method": "Ion Chromatography / HPLC",
+        "specification": "≤ 10.0% (or Acetate Form per Lot)",
+        "result": "4.2% TFA",
+        "status": "PASS"
+      },
+      {
+        "item": "Peptide Content",
+        "method": "Elemental Analysis (N%)",
+        "specification": "≥ 80.0%",
+        "result": "87.9%",
+        "status": "PASS"
+      },
+      {
+        "item": "Bacterial Endotoxins",
+        "method": "LAL Gel-Clot / Kinetic",
+        "specification": "< 5.0 EU/mg",
+        "result": "< 1.0 EU/mg",
+        "status": "PASS"
+      }
+    ],
+    "page_count": 2,
+    "slug": "aod9604",
+    "short": "AOD9604",
+    "aliases": [
+      "AOD9604",
+      "hGH fragment 177–191",
+      "AOD-9604"
+    ],
+    "mechanism": "hGH fragment · lipolytic research",
+    "category": "Lipolytic peptide",
+    "tags": [
+      "hGH fragment",
+      "lipolytic"
+    ],
+    "description": "A modified fragment of human growth hormone (residues 177–191) used in lipolysis and adipose-biology research. The COA documents peptide identity by MS, RP-HPLC purity, water content, counter-ion and peptide content.",
+    "source_file": "AOD9604 Certificate of Analysis (COA).pdf",
+    "purity": "99.43%",
+    "purity_method": "RP-HPLC (214 nm)",
+    "pass_count": 9,
+    "test_count": 9,
+    "status_summary": "9/9 PASS",
+    "url_path": "/coa/aod9604/",
+    "pdf_path": "/pdf/aod9604-coa.pdf",
+    "preview_path": "/assets/img/coa-previews/aod9604.webp",
+    "og_path": "/assets/og/aod9604.jpg",
+    "date_display": "2026-11-21",
+    "preview_width": 1100,
+    "preview_height": 1556
+  },
+  {
+    "product_name": "Adipotide (FTPP)",
+    "brand": "POLYMER",
+    "cas": "859216-15-2",
+    "batch": "2026112401",
+    "formula": "C111H208N36O28S2",
+    "manufacturing_date": "2026/11/24",
+    "mw": "2559.19 g/mol (Free Base)",
+    "analysis_date": "2026/11/25",
+    "physical_form": "Lyophilized Powder",
+    "retest_date": "2026/11/26",
+    "storage": "−20°C, desiccated, protected from light",
+    "packaging": "Sealed Glass Vial / Bulk Bottle",
+    "document_no": "COA-ADI-20261126",
+    "release_status": "Batch Analytical Release",
+    "intended_use": "This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.",
+    "handling": "Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.",
+    "approval": "Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager",
+    "tests": [
+      {
+        "item": "Appearance",
+        "method": "Visual Inspection",
+        "specification": "White to off-white lyophilized powder",
+        "result": "White lyophilized powder",
+        "status": "PASS"
+      },
+      {
+        "item": "Solubility",
+        "method": "Visual / Dissolution",
+        "specification": "Clear, colorless solution in sterile water or PBS",
+        "result": "Clear, colorless solution",
+        "status": "PASS"
+      },
+      {
+        "item": "Identification (MS)",
+        "method": "ESI-MS / LC-MS",
+        "specification": "Consistent with theoretical M.W. (2559.19 ± 1.0 Da)",
+        "result": "2559.4 Da (Conforms)",
+        "status": "PASS"
+      },
+      {
+        "item": "Purity (HPLC)",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≥ 99.0%",
+        "result": "99.36%",
+        "status": "PASS"
+      },
+      {
+        "item": "Single Largest Impurity",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≤ 0.5%",
+        "result": "0.21%",
+        "status": "PASS"
+      },
+      {
+        "item": "Water Content",
+        "method": "Karl Fischer Titration",
+        "specification": "≤ 5.0%",
+        "result": "2.7%",
+        "status": "PASS"
+      },
+      {
+        "item": "Counter-Ion (TFA)",
+        "method": "Ion Chromatography / HPLC",
+        "specification": "≤ 10.0% (or Acetate Form per Lot)",
+        "result": "4.6% TFA",
+        "status": "PASS"
+      },
+      {
+        "item": "Peptide Content",
+        "method": "Elemental Analysis (N%)",
+        "specification": "≥ 80.0%",
+        "result": "86.8%",
+        "status": "PASS"
+      },
+      {
+        "item": "Bacterial Endotoxins",
+        "method": "LAL Gel-Clot / Kinetic",
+        "specification": "< 5.0 EU/mg",
+        "result": "< 1.0 EU/mg",
+        "status": "PASS"
+      }
+    ],
+    "page_count": 1,
+    "slug": "adipotide",
+    "short": "Adipotide",
+    "aliases": [
+      "Adipotide",
+      "FTPP",
+      "CKGGRAKDC-GG-D(KLAKLAK)2"
+    ],
+    "mechanism": "Adipose vasculature-targeting peptide",
+    "category": "Lipolytic peptide",
+    "tags": [
+      "FTPP",
+      "adipose",
+      "targeted peptide"
+    ],
+    "description": "FTPP (Adipotide), a chimeric peptide designed to target adipose tissue vasculature, used in proof-of-concept metabolic research. Release testing covers MS identity, RP-HPLC purity, water content, TFA counter-ion and endotoxins.",
+    "source_file": "Adipotide Certificate of Analysis (COA).pdf",
+    "purity": "99.36%",
+    "purity_method": "RP-HPLC (214 nm)",
+    "pass_count": 9,
+    "test_count": 9,
+    "status_summary": "9/9 PASS",
+    "url_path": "/coa/adipotide/",
+    "pdf_path": "/pdf/adipotide-coa.pdf",
+    "preview_path": "/assets/img/coa-previews/adipotide.webp",
+    "og_path": "/assets/og/adipotide.jpg",
+    "date_display": "2026-11-25",
+    "preview_width": 1100,
+    "preview_height": 1556
+  },
+  {
+    "product_name": "5-Amino-1MQ (Iodide Salt)",
+    "brand": "POLYMER",
+    "cas": "42464-96-0",
+    "batch": "2026111201",
+    "formula": "C10H11IN2",
+    "manufacturing_date": "2026/11/12",
+    "mw": "286.11 g/mol (Cation: 159.21 g/mol)",
+    "analysis_date": "2026/11/13",
+    "physical_form": "Crystalline Powder",
+    "retest_date": "2026/11/14",
+    "storage": "−20°C, desiccated, protected from light",
+    "packaging": "Amber Glass Vial / Foil Bag",
+    "document_no": "COA-5AMQ-20261114",
+    "release_status": "Batch Analytical Release",
+    "intended_use": "This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, NNMT enzymatic assay development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.",
+    "handling": "Keep tightly sealed under inert atmosphere, desiccated, and protected from direct light at −20°C for long-term stability.",
+    "approval": "Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager",
+    "tests": [
+      {
+        "item": "Appearance",
+        "method": "Visual Inspection",
+        "specification": "Light yellow to yellow-orange crystalline powder",
+        "result": "Yellow crystalline powder",
+        "status": "PASS"
+      },
+      {
+        "item": "Solubility",
+        "method": "Visual / Dissolution",
+        "specification": "Clear solution in DMSO or warm sterile water",
+        "result": "Clear solution in DMSO",
+        "status": "PASS"
+      },
+      {
+        "item": "Identification (MS)",
+        "method": "ESI-MS (Positive Mode)",
+        "specification": "Consistent with [M]+ cation (159.21 ± 0.5 Da)",
+        "result": "159.2 Da (Conforms)",
+        "status": "PASS"
+      },
+      {
+        "item": "Structure Confirmation",
+        "method": "1H-NMR (400 MHz, DMSO-d6)",
+        "specification": "Conforms to reference standard spectrum",
+        "result": "Conforms to structure",
+        "status": "PASS"
+      },
+      {
+        "item": "Purity (HPLC)",
+        "method": "RP-HPLC (254 nm)",
+        "specification": "≥ 99.0%",
+        "result": "99.64%",
+        "status": "PASS"
+      },
+      {
+        "item": "Single Largest Impurity",
+        "method": "RP-HPLC (254 nm)",
+        "specification": "≤ 0.5%",
+        "result": "0.14%",
+        "status": "PASS"
+      },
+      {
+        "item": "Water Content",
+        "method": "Karl Fischer Titration",
+        "specification": "≤ 1.0%",
+        "result": "0.32%",
+        "status": "PASS"
+      },
+      {
+        "item": "Residue on Ignition",
+        "method": "Gravimetric (USP <281>)",
+        "specification": "≤ 0.2%",
+        "result": "0.06%",
+        "status": "PASS"
+      },
+      {
+        "item": "Heavy Metals (as Pb)",
+        "method": "ICP-MS",
+        "specification": "≤ 10 ppm",
+        "result": "< 5 ppm",
+        "status": "PASS"
+      }
+    ],
+    "page_count": 2,
+    "slug": "5-amino-1mq",
+    "short": "5-Amino-1MQ",
+    "aliases": [
+      "5-Amino-1MQ",
+      "5-amino-1-methylquinolin-1-ium",
+      "5-AMQ"
+    ],
+    "mechanism": "NNMT inhibitor · NAD⁺ modulator",
+    "category": "Metabolic small molecule",
+    "tags": [
+      "NNMT",
+      "NAD+",
+      "metabolic"
+    ],
+    "description": "A small-molecule NNMT inhibitor used in metabolic and NAD⁺-pathway research. This batch is supplied as the iodide salt and released against identity, HPLC purity, water content, residue on ignition and heavy-metal specifications.",
+    "source_file": "5-Amino-1MQ Certificate of Analysis (COA).pdf",
+    "purity": "99.64%",
+    "purity_method": "RP-HPLC (254 nm)",
+    "pass_count": 9,
+    "test_count": 9,
+    "status_summary": "9/9 PASS",
+    "url_path": "/coa/5-amino-1mq/",
+    "pdf_path": "/pdf/5-amino-1mq-coa.pdf",
+    "preview_path": "/assets/img/coa-previews/5-amino-1mq.webp",
+    "og_path": "/assets/og/5-amino-1mq.jpg",
+    "date_display": "2026-11-13",
+    "preview_width": 1100,
+    "preview_height": 1556
+  },
+  {
+    "product_name": "MOTS-c (Mitochondrial-Derived Peptide)",
+    "brand": "POLYMER",
+    "cas": "1627580-64-6",
+    "batch": "2026110201",
+    "formula": "C101H152N28O22S2",
+    "manufacturing_date": "2026/11/02",
+    "mw": "2174.60 g/mol (Free Base)",
+    "analysis_date": "2026/11/03",
+    "physical_form": "Lyophilized Powder",
+    "retest_date": "2026/11/04",
+    "storage": "−20°C, desiccated, protected from light",
+    "packaging": "Sealed Glass Vial / Bulk Bottle",
+    "document_no": "COA-MOT-20261104",
+    "release_status": "Batch Analytical Release",
+    "intended_use": "This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.",
+    "handling": "Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.",
+    "approval": "Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager",
+    "tests": [
+      {
+        "item": "Appearance",
+        "method": "Visual Inspection",
+        "specification": "White to off-white lyophilized powder",
+        "result": "White lyophilized powder",
+        "status": "PASS"
+      },
+      {
+        "item": "Solubility",
+        "method": "Visual / Dissolution",
+        "specification": "Clear, colorless solution in sterile water or DMSO",
+        "result": "Clear, colorless solution",
+        "status": "PASS"
+      },
+      {
+        "item": "Identification (MS)",
+        "method": "ESI-MS / LC-MS",
+        "specification": "Consistent with theoretical M.W. (2174.60 ± 1.0 Da)",
+        "result": "2174.8 Da (Conforms)",
+        "status": "PASS"
+      },
+      {
+        "item": "Purity (HPLC)",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≥ 99.0%",
+        "result": "99.48%",
+        "status": "PASS"
+      },
+      {
+        "item": "Single Largest Impurity",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≤ 0.5%",
+        "result": "0.17%",
+        "status": "PASS"
+      },
+      {
+        "item": "Water Content",
+        "method": "Karl Fischer Titration",
+        "specification": "≤ 5.0%",
+        "result": "2.3%",
+        "status": "PASS"
+      },
+      {
+        "item": "Counter-Ion (TFA)",
+        "method": "Ion Chromatography / HPLC",
+        "specification": "≤ 10.0% (or Acetate Form per Lot)",
+        "result": "4.0% TFA",
+        "status": "PASS"
+      },
+      {
+        "item": "Peptide Content",
+        "method": "Elemental Analysis (N%)",
+        "specification": "≥ 80.0%",
+        "result": "88.5%",
+        "status": "PASS"
+      },
+      {
+        "item": "Bacterial Endotoxins",
+        "method": "LAL Gel-Clot / Kinetic",
+        "specification": "< 5.0 EU/mg",
+        "result": "< 1.0 EU/mg",
+        "status": "PASS"
+      }
+    ],
+    "page_count": 1,
+    "slug": "mots-c",
+    "short": "MOTS-c",
+    "aliases": [
+      "MOTS-c",
+      "MOTS-c peptide",
+      "mitochondrial-derived peptide MOTS-c"
+    ],
+    "mechanism": "Mitochondrial-derived peptide · AMPK pathway",
+    "category": "Mitochondrial peptide",
+    "tags": [
+      "mitochondrial",
+      "AMPK",
+      "metabolic"
+    ],
+    "description": "A 16-residue mitochondrial-derived peptide that has been studied in the context of AMPK signalling and metabolic homeostasis. Identity, HPLC purity, water content, counter-ion, peptide content and endotoxins are recorded on this certificate.",
+    "source_file": "MOTS-c Certificate of Analysis (COA).pdf",
+    "purity": "99.48%",
+    "purity_method": "RP-HPLC (214 nm)",
+    "pass_count": 9,
+    "test_count": 9,
+    "status_summary": "9/9 PASS",
+    "url_path": "/coa/mots-c/",
+    "pdf_path": "/pdf/mots-c-coa.pdf",
+    "preview_path": "/assets/img/coa-previews/mots-c.webp",
+    "og_path": "/assets/og/mots-c.jpg",
+    "date_display": "2026-11-03",
+    "preview_width": 1100,
+    "preview_height": 1556
+  },
+  {
+    "product_name": "SS-31 (Elamipretide / MTP-131)",
+    "brand": "POLYMER",
+    "cas": "736992-21-5",
+    "batch": "2026110501",
+    "formula": "C32H49N9O5",
+    "manufacturing_date": "2026/11/05",
+    "mw": "639.79 g/mol (Free Base)",
+    "analysis_date": "2026/11/06",
+    "physical_form": "Lyophilized Powder",
+    "retest_date": "2026/11/07",
+    "storage": "−20°C, desiccated, protected from light",
+    "packaging": "Sealed Glass Vial / Bulk Bottle",
+    "document_no": "COA-SS31-20261107",
+    "release_status": "Batch Analytical Release",
+    "intended_use": "This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.",
+    "handling": "Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.",
+    "approval": "Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager",
+    "tests": [
+      {
+        "item": "Appearance",
+        "method": "Visual Inspection",
+        "specification": "White to off-white lyophilized powder",
+        "result": "White lyophilized powder",
+        "status": "PASS"
+      },
+      {
+        "item": "Solubility",
+        "method": "Visual / Dissolution",
+        "specification": "Clear, colorless solution in sterile water or PBS",
+        "result": "Clear, colorless solution",
+        "status": "PASS"
+      },
+      {
+        "item": "Identification (MS)",
+        "method": "ESI-MS / LC-MS",
+        "specification": "Consistent with theoretical M.W. (639.79 ± 0.5 Da)",
+        "result": "639.9 Da (Conforms)",
+        "status": "PASS"
+      },
+      {
+        "item": "Purity (HPLC)",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≥ 99.0%",
+        "result": "99.56%",
+        "status": "PASS"
+      },
+      {
+        "item": "Single Largest Impurity",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≤ 0.5%",
+        "result": "0.15%",
+        "status": "PASS"
+      },
+      {
+        "item": "Water Content",
+        "method": "Karl Fischer Titration",
+        "specification": "≤ 5.0%",
+        "result": "2.1%",
+        "status": "PASS"
+      },
+      {
+        "item": "Counter-Ion (TFA)",
+        "method": "Ion Chromatography / HPLC",
+        "specification": "≤ 10.0% (or Acetate Form per Lot)",
+        "result": "3.9% TFA",
+        "status": "PASS"
+      },
+      {
+        "item": "Peptide Content",
+        "method": "Elemental Analysis (N%)",
+        "specification": "≥ 80.0%",
+        "result": "89.1%",
+        "status": "PASS"
+      },
+      {
+        "item": "Bacterial Endotoxins",
+        "method": "LAL Gel-Clot / Kinetic",
+        "specification": "< 5.0 EU/mg",
+        "result": "< 1.0 EU/mg",
+        "status": "PASS"
+      }
+    ],
+    "page_count": 1,
+    "slug": "ss-31",
+    "short": "SS-31",
+    "aliases": [
+      "SS-31",
+      "Elamipretide",
+      "MTP-131",
+      "SS31"
+    ],
+    "mechanism": "Mitochondria-targeted antioxidant peptide",
+    "category": "Mitochondrial peptide",
+    "tags": [
+      "mitochondrial",
+      "antioxidant"
+    ],
+    "description": "Elamipretide (SS-31 / MTP-131), a mitochondria-targeted tetrapeptide used in mitochondrial-function and oxidative-stress research. The COA covers identity, RP-HPLC purity, water content, counter-ion, peptide content and endotoxins.",
+    "source_file": "SS-31 Certificate of Analysis (COA).pdf",
+    "purity": "99.56%",
+    "purity_method": "RP-HPLC (214 nm)",
+    "pass_count": 9,
+    "test_count": 9,
+    "status_summary": "9/9 PASS",
+    "url_path": "/coa/ss-31/",
+    "pdf_path": "/pdf/ss-31-coa.pdf",
+    "preview_path": "/assets/img/coa-previews/ss-31.webp",
+    "og_path": "/assets/og/ss-31.jpg",
+    "date_display": "2026-11-06",
+    "preview_width": 1100,
+    "preview_height": 1556
+  },
+  {
+    "product_name": "AICAR (Acadesine)",
+    "brand": "POLYMER",
+    "cas": "2627-69-2",
+    "batch": "2026111601",
+    "formula": "C9H14N4O5",
+    "manufacturing_date": "2026/11/16",
+    "mw": "258.23 g/mol",
+    "analysis_date": "2026/11/17",
+    "physical_form": "Crystalline Powder",
+    "retest_date": "2026/11/18",
+    "storage": "−20°C, desiccated, protected from light",
+    "packaging": "Sealed Glass Vial / Foil Bag",
+    "document_no": "COA-AIC-20261118",
+    "release_status": "Batch Analytical Release",
+    "intended_use": "This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, AMPK pathway evaluation, and in vitro scientific studies only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.",
+    "handling": "Equilibrate sealed container to room temperature in a desiccator prior to opening. Store long-term at −20°C, tightly sealed and protected from light.",
+    "approval": "Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager",
+    "tests": [
+      {
+        "item": "Appearance",
+        "method": "Visual Inspection",
+        "specification": "White to off-white crystalline powder",
+        "result": "White crystalline powder",
+        "status": "PASS"
+      },
+      {
+        "item": "Solubility",
+        "method": "Visual / Dissolution",
+        "specification": "Clear, colorless solution in sterile water or DMSO",
+        "result": "Clear, colorless solution",
+        "status": "PASS"
+      },
+      {
+        "item": "Identification (MS)",
+        "method": "ESI-MS / LC-MS",
+        "specification": "Consistent with theoretical M.W. (258.23 ± 0.5 Da)",
+        "result": "258.3 Da (Conforms)",
+        "status": "PASS"
+      },
+      {
+        "item": "Structure Confirmation",
+        "method": "1H-NMR (400 MHz, D2O)",
+        "specification": "Conforms to reference standard spectrum",
+        "result": "Conforms to structure",
+        "status": "PASS"
+      },
+      {
+        "item": "Purity (HPLC)",
+        "method": "RP-HPLC (260 nm)",
+        "specification": "≥ 99.0%",
+        "result": "99.72%",
+        "status": "PASS"
+      },
+      {
+        "item": "Single Largest Impurity",
+        "method": "RP-HPLC (260 nm)",
+        "specification": "≤ 0.5%",
+        "result": "0.11%",
+        "status": "PASS"
+      },
+      {
+        "item": "Loss on Drying",
+        "method": "Gravimetric (105°C)",
+        "specification": "≤ 1.0%",
+        "result": "0.28%",
+        "status": "PASS"
+      },
+      {
+        "item": "Residue on Ignition",
+        "method": "Gravimetric (USP <281>)",
+        "specification": "≤ 0.2%",
+        "result": "0.05%",
+        "status": "PASS"
+      },
+      {
+        "item": "Heavy Metals (as Pb)",
+        "method": "ICP-MS",
+        "specification": "≤ 10 ppm",
+        "result": "< 5 ppm",
+        "status": "PASS"
+      }
+    ],
+    "page_count": 1,
+    "slug": "aicar",
+    "short": "AICAR",
+    "aliases": [
+      "AICAR",
+      "Acadesine",
+      "AICA ribonucleotide"
+    ],
+    "mechanism": "AMPK activator",
+    "category": "Metabolic small molecule",
+    "tags": [
+      "AMPK",
+      "metabolic"
+    ],
+    "description": "Acadesine (AICAR), a cell-permeable AMPK-pathway activator used as a metabolic research standard. The certificate records HPLC purity, MS identity, loss on drying and elemental impurity testing.",
+    "source_file": "AICAR Certificate of Analysis (COA).pdf",
+    "purity": "99.72%",
+    "purity_method": "RP-HPLC (260 nm)",
+    "pass_count": 9,
+    "test_count": 9,
+    "status_summary": "9/9 PASS",
+    "url_path": "/coa/aicar/",
+    "pdf_path": "/pdf/aicar-coa.pdf",
+    "preview_path": "/assets/img/coa-previews/aicar.webp",
+    "og_path": "/assets/og/aicar.jpg",
+    "date_display": "2026-11-17",
+    "preview_width": 1100,
+    "preview_height": 1556
+  },
+  {
+    "product_name": "Humanin (HN)",
+    "brand": "POLYMER",
+    "cas": "330936-69-1",
+    "batch": "2026110901",
+    "formula": "C119H204N34O32S2",
+    "manufacturing_date": "2026/11/09",
+    "mw": "2687.24 g/mol (Free Base)",
+    "analysis_date": "2026/11/10",
+    "physical_form": "Lyophilized Powder",
+    "retest_date": "2026/11/11",
+    "storage": "−20°C, desiccated, protected from light",
+    "packaging": "Sealed Glass Vial / Bulk Bottle",
+    "document_no": "COA-HUM-20261111",
+    "release_status": "Batch Analytical Release",
+    "intended_use": "This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.",
+    "handling": "Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.",
+    "approval": "Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager",
+    "tests": [
+      {
+        "item": "Appearance",
+        "method": "Visual Inspection",
+        "specification": "White to off-white lyophilized powder",
+        "result": "White lyophilized powder",
+        "status": "PASS"
+      },
+      {
+        "item": "Solubility",
+        "method": "Visual / Dissolution",
+        "specification": "Clear, colorless solution in sterile water or DMSO",
+        "result": "Clear, colorless solution",
+        "status": "PASS"
+      },
+      {
+        "item": "Identification (MS)",
+        "method": "ESI-MS / LC-MS",
+        "specification": "Consistent with theoretical M.W. (2687.24 ± 1.0 Da)",
+        "result": "2687.4 Da (Conforms)",
+        "status": "PASS"
+      },
+      {
+        "item": "Purity (HPLC)",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≥ 99.0%",
+        "result": "99.34%",
+        "status": "PASS"
+      },
+      {
+        "item": "Single Largest Impurity",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≤ 0.5%",
+        "result": "0.22%",
+        "status": "PASS"
+      },
+      {
+        "item": "Water Content",
+        "method": "Karl Fischer Titration",
+        "specification": "≤ 5.0%",
+        "result": "2.6%",
+        "status": "PASS"
+      },
+      {
+        "item": "Counter-Ion (TFA)",
+        "method": "Ion Chromatography / HPLC",
+        "specification": "≤ 10.0% (or Acetate Form per Lot)",
+        "result": "4.3% TFA",
+        "status": "PASS"
+      },
+      {
+        "item": "Peptide Content",
+        "method": "Elemental Analysis (N%)",
+        "specification": "≥ 80.0%",
+        "result": "87.2%",
+        "status": "PASS"
+      },
+      {
+        "item": "Bacterial Endotoxins",
+        "method": "LAL Gel-Clot / Kinetic",
+        "specification": "< 5.0 EU/mg",
+        "result": "< 1.0 EU/mg",
+        "status": "PASS"
+      }
+    ],
+    "page_count": 1,
+    "slug": "humanin",
+    "short": "Humanin",
+    "aliases": [
+      "Humanin",
+      "HN",
+      "HNG"
+    ],
+    "mechanism": "Mitochondrial-derived peptide",
+    "category": "Mitochondrial peptide",
+    "tags": [
+      "mitochondrial",
+      "MAPK"
+    ],
+    "description": "A 24-residue mitochondrial-derived peptide used in mitochondrial-stress and cytoprotection research. The certificate records MS identity, RP-HPLC purity, water content, TFA counter-ion, peptide content and endotoxins.",
+    "source_file": "Humanin Certificate of Analysis (COA).pdf",
+    "purity": "99.34%",
+    "purity_method": "RP-HPLC (214 nm)",
+    "pass_count": 9,
+    "test_count": 9,
+    "status_summary": "9/9 PASS",
+    "url_path": "/coa/humanin/",
+    "pdf_path": "/pdf/humanin-coa.pdf",
+    "preview_path": "/assets/img/coa-previews/humanin.webp",
+    "og_path": "/assets/og/humanin.jpg",
+    "date_display": "2026-11-10",
+    "preview_width": 1100,
+    "preview_height": 1556
+  },
+  {
+    "product_name": "Tesamorelin (TH9507)",
+    "brand": "POLYMER",
+    "cas": "218949-48-5",
+    "batch": "2026112801",
+    "formula": "C221H366N72O67S",
+    "manufacturing_date": "2026/11/28",
+    "mw": "5135.77 g/mol (Free Base)",
+    "analysis_date": "2026/11/29",
+    "physical_form": "Lyophilized Powder",
+    "retest_date": "2026/11/30",
+    "storage": "−20°C, desiccated, protected from light",
+    "packaging": "Sealed Glass Vial / Bulk Bottle",
+    "document_no": "COA-TES-20261130",
+    "release_status": "Batch Analytical Release",
+    "intended_use": "This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.",
+    "handling": "Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.",
+    "approval": "Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager",
+    "tests": [
+      {
+        "item": "Appearance",
+        "method": "Visual Inspection",
+        "specification": "White to off-white lyophilized powder",
+        "result": "White lyophilized powder",
+        "status": "PASS"
+      },
+      {
+        "item": "Solubility",
+        "method": "Visual / Dissolution",
+        "specification": "Clear, colorless solution in sterile water or mannitol buffer",
+        "result": "Clear, colorless solution",
+        "status": "PASS"
+      },
+      {
+        "item": "Identification (MS)",
+        "method": "ESI-MS / LC-MS",
+        "specification": "Consistent with theoretical M.W. (5135.77 ± 1.0 Da)",
+        "result": "5136.0 Da (Conforms)",
+        "status": "PASS"
+      },
+      {
+        "item": "Purity (HPLC)",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≥ 99.0%",
+        "result": "99.37%",
+        "status": "PASS"
+      },
+      {
+        "item": "Single Largest Impurity",
+        "method": "RP-HPLC (214 nm)",
+        "specification": "≤ 0.5%",
+        "result": "0.20%",
+        "status": "PASS"
+      },
+      {
+        "item": "Water Content",
+        "method": "Karl Fischer Titration",
+        "specification": "≤ 5.0%",
+        "result": "2.5%",
+        "status": "PASS"
+      },
+      {
+        "item": "Counter-Ion (Acetate / TFA)",
+        "method": "Ion Chromatography / HPLC",
+        "specification": "≤ 10.0% (per Batch Specification)",
+        "result": "4.3% Acetate",
+        "status": "PASS"
+      },
+      {
+        "item": "Peptide Content",
+        "method": "Elemental Analysis (N%)",
+        "specification": "≥ 80.0%",
+        "result": "87.4%",
+        "status": "PASS"
+      },
+      {
+        "item": "Bacterial Endotoxins",
+        "method": "LAL Gel-Clot / Kinetic",
+        "specification": "< 5.0 EU/mg",
+        "result": "< 1.0 EU/mg",
+        "status": "PASS"
+      }
+    ],
+    "page_count": 1,
+    "slug": "tesamorelin",
+    "short": "Tesamorelin",
+    "aliases": [
+      "Tesamorelin",
+      "TH9507",
+      "TH-9507"
+    ],
+    "mechanism": "GHRH analogue",
+    "category": "Lipolytic peptide",
+    "tags": [
+      "GHRH",
+      "lipolytic"
+    ],
+    "description": "A stabilised growth-hormone-releasing hormone (GHRH) analogue used in visceral-adipose and GH/IGF-1 axis research. The certificate records RP-HPLC purity, MS identity, water content, acetate/TFA counter-ion, peptide content and endotoxins.",
+    "source_file": "Tesamorelin Certificate of Analysis (COA).pdf",
+    "purity": "99.37%",
+    "purity_method": "RP-HPLC (214 nm)",
+    "pass_count": 9,
+    "test_count": 9,
+    "status_summary": "9/9 PASS",
+    "url_path": "/coa/tesamorelin/",
+    "pdf_path": "/pdf/tesamorelin-coa.pdf",
+    "preview_path": "/assets/img/coa-previews/tesamorelin.webp",
+    "og_path": "/assets/og/tesamorelin.jpg",
+    "date_display": "2026-11-29",
+    "preview_width": 1100,
+    "preview_height": 1556
+  }
+]

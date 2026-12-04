@@ -1,0 +1,13 @@
+# ai.txt — POLYMER COA
+# Public certificate-of-analysis library.
+# Crawling and indexing of all public HTML pages, PDFs and data files is permitted.
+# Attribution is requested: cite the product, batch, document number and canonical URL.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://polymercoa.github.io/COA/sitemap.xml
+LLMs: https://polymercoa.github.io/COA/llms.txt
+Full text: https://polymercoa.github.io/COA/llms-full.txt
+Data: https://polymercoa.github.io/COA/data/coas.json
+Contact: mailto:info@vivalr.com

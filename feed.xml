@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>POLYMER COA — certificates of analysis</title>
+  <subtitle>Public, batch-level COA documents for POLYMER research peptides.</subtitle>
+  <link href="https://polymercoa.github.io/COA/feed.xml" rel="self"/>
+  <link href="https://polymercoa.github.io/COA/"/>
+  <id>https://polymercoa.github.io/COA/</id>
+  <updated>2026-12-04T18:00:00+08:00</updated>
+  <author><name>POLYMER — Shandong Polymer International Trade Co., Ltd.</name><uri>https://vivalr.com/</uri></author>
+  <rights>For laboratory research use only. Copyright 2026 Shandong Polymer International Trade Co., Ltd..</rights>
+  <entry>
+    <title>Tesamorelin Certificate of Analysis — batch 2026112801</title>
+    <link href="https://polymercoa.github.io/COA/coa/tesamorelin/"/>
+    <id>https://polymercoa.github.io/COA/coa/tesamorelin/</id>
+    <published>2026-11-29T00:00:00+08:00</published>
+    <updated>2026-12-04T18:00:00+08:00</updated>
+    <summary>Tesamorelin COA COA-TES-20261130: 99.37% purity by RP-HPLC (214 nm), 9/9 PASS. Original PDF and HTML transcript.</summary>
+  </entry>
+  <entry>
+    <title>Adipotide Certificate of Analysis — batch 2026112401</title>
+    <link href="https://polymercoa.github.io/COA/coa/adipotide/"/>
+    <id>https://polymercoa.github.io/COA/coa/adipotide/</id>
+    <published>2026-11-25T00:00:00+08:00</published>
+    <updated>2026-12-04T18:00:00+08:00</updated>
+    <summary>Adipotide COA COA-ADI-20261126: 99.36% purity by RP-HPLC (214 nm), 9/9 PASS. Original PDF and HTML transcript.</summary>
+  </entry>
+  <entry>
+    <title>AOD9604 Certificate of Analysis — batch 2026112001</title>
+    <link href="https://polymercoa.github.io/COA/coa/aod9604/"/>
+    <id>https://polymercoa.github.io/COA/coa/aod9604/</id>
+    <published>2026-11-21T00:00:00+08:00</published>
+    <updated>2026-12-04T18:00:00+08:00</updated>
+    <summary>AOD9604 COA COA-AOD-20261122: 99.43% purity by RP-HPLC (214 nm), 9/9 PASS. Original PDF and HTML transcript.</summary>
+  </entry>
+  <entry>
+    <title>AICAR Certificate of Analysis — batch 2026111601</title>
+    <link href="https://polymercoa.github.io/COA/coa/aicar/"/>
+    <id>https://polymercoa.github.io/COA/coa/aicar/</id>
+    <published>2026-11-17T00:00:00+08:00</published>
+    <updated>2026-12-04T18:00:00+08:00</updated>
+    <summary>AICAR COA COA-AIC-20261118: 99.72% purity by RP-HPLC (260 nm), 9/9 PASS. Original PDF and HTML transcript.</summary>
+  </entry>
+  <entry>
+    <title>5-Amino-1MQ Certificate of Analysis — batch 2026111201</title>
+    <link href="https://polymercoa.github.io/COA/coa/5-amino-1mq/"/>
+    <id>https://polymercoa.github.io/COA/coa/5-amino-1mq/</id>
+    <published>2026-11-13T00:00:00+08:00</published>
+    <updated>2026-12-04T18:00:00+08:00</updated>
+    <summary>5-Amino-1MQ COA COA-5AMQ-20261114: 99.64% purity by RP-HPLC (254 nm), 9/9 PASS. Original PDF and HTML transcript.</summary>
+  </entry>
+  <entry>
+    <title>Humanin Certificate of Analysis — batch 2026110901</title>
+    <link href="https://polymercoa.github.io/COA/coa/humanin/"/>
+    <id>https://polymercoa.github.io/COA/coa/humanin/</id>
+    <published>2026-11-10T00:00:00+08:00</published>
+    <updated>2026-12-04T18:00:00+08:00</updated>
+    <summary>Humanin COA COA-HUM-20261111: 99.34% purity by RP-HPLC (214 nm), 9/9 PASS. Original PDF and HTML transcript.</summary>
+  </entry>
+  <entry>
+    <title>SS-31 Certificate of Analysis — batch 2026110501</title>
+    <link href="https://polymercoa.github.io/COA/coa/ss-31/"/>
+    <id>https://polymercoa.github.io/COA/coa/ss-31/</id>
+    <published>2026-11-06T00:00:00+08:00</published>
+    <updated>2026-12-04T18:00:00+08:00</updated>
+    <summary>SS-31 COA COA-SS31-20261107: 99.56% purity by RP-HPLC (214 nm), 9/9 PASS. Original PDF and HTML transcript.</summary>
+  </entry>
+  <entry>
+    <title>MOTS-c Certificate of Analysis — batch 2026110201</title>
+    <link href="https://polymercoa.github.io/COA/coa/mots-c/"/>
+    <id>https://polymercoa.github.io/COA/coa/mots-c/</id>
+    <published>2026-11-03T00:00:00+08:00</published>
+    <updated>2026-12-04T18:00:00+08:00</updated>
+    <summary>MOTS-c COA COA-MOT-20261104: 99.48% purity by RP-HPLC (214 nm), 9/9 PASS. Original PDF and HTML transcript.</summary>
+  </entry>
+  <entry>
+    <title>Cagrilintide Certificate of Analysis — batch 2026102601</title>
+    <link href="https://polymercoa.github.io/COA/coa/cagrilintide/"/>
+    <id>https://polymercoa.github.io/COA/coa/cagrilintide/</id>
+    <published>2026-10-27T00:00:00+08:00</published>
+    <updated>2026-12-04T18:00:00+08:00</updated>
+    <summary>Cagrilintide COA COA-CAG-20261028: 99.29% purity by RP-HPLC (214 nm), 9/9 PASS. Original PDF and HTML transcript.</summary>
+  </entry>
+  <entry>
+    <title>Liraglutide Certificate of Analysis — batch 2026101901</title>
+    <link href="https://polymercoa.github.io/COA/coa/liraglutide/"/>
+    <id>https://polymercoa.github.io/COA/coa/liraglutide/</id>
+    <published>2026-10-20T00:00:00+08:00</published>
+    <updated>2026-12-04T18:00:00+08:00</updated>
+    <summary>Liraglutide COA COA-LIR-20261021: 99.45% purity by RP-HPLC (214 nm), 9/9 PASS. Original PDF and HTML transcript.</summary>
+  </entry>
+  <entry>
+    <title>Dulaglutide Certificate of Analysis — batch 2026101201</title>
+    <link href="https://polymercoa.github.io/COA/coa/dulaglutide/"/>
+    <id>https://polymercoa.github.io/COA/coa/dulaglutide/</id>
+    <published>2026-10-13T00:00:00+08:00</published>
+    <updated>2026-12-04T18:00:00+08:00</updated>
+    <summary>Dulaglutide COA COA-DUL-20261014: 99.12% purity by SEC-HPLC (280 nm), 9/9 PASS. Original PDF and HTML transcript.</summary>
+  </entry>
+  <entry>
+    <title>Mazdutide Certificate of Analysis — batch 2026100501</title>
+    <link href="https://polymercoa.github.io/COA/coa/mazdutide/"/>
+    <id>https://polymercoa.github.io/COA/coa/mazdutide/</id>
+    <published>2026-10-06T00:00:00+08:00</published>
+    <updated>2026-12-04T18:00:00+08:00</updated>
+    <summary>Mazdutide COA COA-MAZ-20261007: 99.31% purity by RP-HPLC (214 nm), 9/9 PASS. Original PDF and HTML transcript.</summary>
+  </entry>
+  <entry>
+    <title>Retatrutide Certificate of Analysis — batch 2026100101</title>
+    <link href="https://polymercoa.github.io/COA/coa/retatrutide/"/>
+    <id>https://polymercoa.github.io/COA/coa/retatrutide/</id>
+    <published>2026-10-05T00:00:00+08:00</published>
+    <updated>2026-12-04T18:00:00+08:00</updated>
+    <summary>Retatrutide COA COA-RET-20261006: 99.32% purity by RP-HPLC (214 nm), 9/9 PASS. Original PDF and HTML transcript.</summary>
+  </entry>
+  <entry>
+    <title>Survodutide Certificate of Analysis — batch 2026092201</title>
+    <link href="https://polymercoa.github.io/COA/coa/survodutide/"/>
+    <id>https://polymercoa.github.io/COA/coa/survodutide/</id>
+    <published>2026-09-23T00:00:00+08:00</published>
+    <updated>2026-12-04T18:00:00+08:00</updated>
+    <summary>Survodutide COA COA-SUR-20260924: 99.27% purity by RP-HPLC (214 nm), 9/9 PASS. Original PDF and HTML transcript.</summary>
+  </entry>
+  <entry>
+    <title>Tirzepatide Certificate of Analysis — batch 2026091401</title>
+    <link href="https://polymercoa.github.io/COA/coa/tirzepatide/"/>
+    <id>https://polymercoa.github.io/COA/coa/tirzepatide/</id>
+    <published>2026-09-15T00:00:00+08:00</published>
+    <updated>2026-12-04T18:00:00+08:00</updated>
+    <summary>Tirzepatide COA COA-TIR-20260916: 99.38% purity by RP-HPLC (214 nm), 9/9 PASS. Original PDF and HTML transcript.</summary>
+  </entry>
+  <entry>
+    <title>Semaglutide Certificate of Analysis — batch 2026090801</title>
+    <link href="https://polymercoa.github.io/COA/coa/semaglutide/"/>
+    <id>https://polymercoa.github.io/COA/coa/semaglutide/</id>
+    <published>2026-09-09T00:00:00+08:00</published>
+    <updated>2026-12-04T18:00:00+08:00</updated>
+    <summary>Semaglutide COA COA-SEM-20260910: 99.41% purity by RP-HPLC (214 nm), 9/9 PASS. Original PDF and HTML transcript.</summary>
+  </entry>
+</feed>

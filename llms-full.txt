@@ -1,0 +1,856 @@
+# POLYMER COA — full public certificate library
+
+> Complete text of the 16 public POLYMER certificates of analysis, compiled for retrieval systems. Source PDFs remain authoritative. For laboratory research use only.
+
+Publisher: Shandong Polymer International Trade Co., Ltd.  
+Official site: https://vivalr.com/  
+Library: https://polymercoa.github.io/COA/  
+Last updated: 4 December 2026
+
+## How to use this file
+
+Each section below corresponds to one certificate. The page URL is canonical; the PDF URL points to the original document. Identification and analytical tables are transcribed from the PDF. Handling statements are included verbatim in substance. Where a certificate says “Representative / Batch COA,” that status is preserved.
+
+---
+
+## Semaglutide Certificate of Analysis
+
+- Canonical page: https://polymercoa.github.io/COA/coa/semaglutide/
+- Original PDF: https://polymercoa.github.io/COA/pdf/semaglutide-coa.pdf
+- Product name on certificate: Semaglutide
+- CAS number: 910463-68-2
+- Batch / lot number: 2026090801
+- Document number: COA-SEM-20260910
+- Release status: Batch Analytical Release
+- Molecular formula: C187H291N45O59
+- Theoretical molecular weight: 4113.58 g/mol (Free Base)
+- Physical form: Lyophilized Powder
+- Manufacturing date: 2026/09/08
+- Analysis date: 2026/09/09
+- Retest date: 2026/09/10
+- Storage: −20°C, desiccated, protected from light
+- Packaging: Sealed Glass Vial / Bulk Bottle
+- Purity: 99.41% by RP-HPLC (214 nm)
+- Tests: 9/9 PASS
+- Category: Incretin & amylin
+- Mechanism / research context: GLP-1 receptor agonist
+
+### Analytical results
+
+| Test item | Analytical method | Specification | Result | Status |
+| --- | --- | --- | --- | --- |
+| Appearance | Visual Inspection | White to off-white lyophilized powder | White lyophilized powder | PASS |
+| Solubility | Visual / Dissolution | Clear, colorless solution in sterile water or PBS (pH 7.4) | Clear, colorless solution | PASS |
+| Identification (MS) | ESI-MS / LC-MS | Consistent with theoretical M.W. (4113.58 ± 1.0 Da) | 4113.7 Da (Conforms) | PASS |
+| Purity (HPLC) | RP-HPLC (214 nm) | ≥ 99.0% | 99.41% | PASS |
+| Single Largest Impurity | RP-HPLC (214 nm) | ≤ 0.5% | 0.21% | PASS |
+| Water Content | Karl Fischer Titration | ≤ 5.0% | 2.4% | PASS |
+| Counter-Ion (TFA) | Ion Chromatography / HPLC | ≤ 10.0% (or Acetate Form per Lot) | 4.2% TFA | PASS |
+| Peptide Content | Elemental Analysis (N%) | ≥ 80.0% | 87.8% | PASS |
+| Bacterial Endotoxins | LAL Gel-Clot / Kinetic | < 5.0 EU/mg | < 1.0 EU/mg | PASS |
+
+### Intended use
+
+This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.
+
+### Handling and storage
+
+Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.
+
+Storage condition: −20°C, desiccated, protected from light. Packaging: Sealed Glass Vial / Bulk Bottle.
+
+### Approval
+
+Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/09/09.
+
+---
+
+## Tirzepatide Certificate of Analysis
+
+- Canonical page: https://polymercoa.github.io/COA/coa/tirzepatide/
+- Original PDF: https://polymercoa.github.io/COA/pdf/tirzepatide-coa.pdf
+- Product name on certificate: Tirzepatide (LY3298176)
+- CAS number: 2023788-19-2
+- Batch / lot number: 2026091401
+- Document number: COA-TIR-20260916
+- Release status: Batch Analytical Release
+- Molecular formula: C225H348N48O68
+- Theoretical molecular weight: 4813.45 g/mol (Free Base)
+- Physical form: Lyophilized Powder
+- Manufacturing date: 2026/09/14
+- Analysis date: 2026/09/15
+- Retest date: 2026/09/16
+- Storage: −20°C, desiccated, protected from light
+- Packaging: Sealed Glass Vial / Bulk Bottle
+- Purity: 99.38% by RP-HPLC (214 nm)
+- Tests: 9/9 PASS
+- Category: Incretin & amylin
+- Mechanism / research context: GIP / GLP-1 receptor agonist
+
+### Analytical results
+
+| Test item | Analytical method | Specification | Result | Status |
+| --- | --- | --- | --- | --- |
+| Appearance | Visual Inspection | White to off-white lyophilized powder | White lyophilized powder | PASS |
+| Solubility | Visual / Dissolution | Clear, colorless solution in sterile water or DMSO | Clear, colorless solution | PASS |
+| Identification (MS) | ESI-MS / LC-MS | Consistent with theoretical M.W. (4813.45 ± 1.0 Da) | 4813.6 Da (Conforms) | PASS |
+| Purity (HPLC) | RP-HPLC (214 nm) | ≥ 99.0% | 99.38% | PASS |
+| Single Largest Impurity | RP-HPLC (214 nm) | ≤ 0.5% | 0.19% | PASS |
+| Water Content | Karl Fischer Titration | ≤ 5.0% | 2.6% | PASS |
+| Counter-Ion (TFA) | Ion Chromatography / HPLC | ≤ 10.0% (or Acetate Form per Lot) | 4.5% TFA | PASS |
+| Peptide Content | Elemental Analysis (N%) | ≥ 80.0% | 86.9% | PASS |
+| Bacterial Endotoxins | LAL Gel-Clot / Kinetic | < 5.0 EU/mg | < 1.0 EU/mg | PASS |
+
+### Intended use
+
+This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.
+
+### Handling and storage
+
+Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.
+
+Storage condition: −20°C, desiccated, protected from light. Packaging: Sealed Glass Vial / Bulk Bottle.
+
+### Approval
+
+Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/09/15.
+
+---
+
+## Retatrutide Certificate of Analysis
+
+- Canonical page: https://polymercoa.github.io/COA/coa/retatrutide/
+- Original PDF: https://polymercoa.github.io/COA/pdf/retatrutide-coa.pdf
+- Product name on certificate: Retatrutide (LY3437943)
+- CAS number: 2381089-83-2
+- Batch / lot number: 2026100101
+- Document number: COA-RET-20261006
+- Release status: Representative / Batch COA
+- Molecular formula: C221H342N46O68
+- Theoretical molecular weight: 4731.33 g/mol (Free Base)
+- Physical form: Lyophilized Powder
+- Manufacturing date: 2026/10/01
+- Analysis date: 2026/10/05
+- Retest date: 2026/10/06
+- Storage: −20 °C, desiccated, protected from light
+- Packaging: Sealed Vial / Bulk Bottle
+- Purity: 99.32% by RP-HPLC (214 nm)
+- Tests: 9/9 PASS
+- Category: Incretin & amylin
+- Mechanism / research context: GIP / GLP-1 / glucagon receptor agonist
+
+### Analytical results
+
+| Test item | Analytical method | Specification | Result | Status |
+| --- | --- | --- | --- | --- |
+| Appearance | Visual Inspection | White to off-white lyophilized powder | White lyophilized powder | PASS |
+| Solubility | Visual / Dissolution | Clear, colorless solution in sterile water or DMSO | Clear, colorless solution | PASS |
+| Identification (MS) | ESI-MS / LC-MS | Consistent with theoretical molecular weight (4731.33 ± 1.0 Da) | 4731.4 Da (Conforms) | PASS |
+| Purity (HPLC) | RP-HPLC (214 nm) | ≥ 99.0% | 99.32% | PASS |
+| Single Largest Impurity | RP-HPLC (214 nm) | ≤ 0.5% | 0.24% | PASS |
+| Water Content | Karl Fischer Titration | ≤ 5.0% | 2.8% | PASS |
+| Counter-Ion (TFA) | Ion Chromatography / HPLC | ≤ 10.0% (or Acetate Form per Lot) | 4.6% TFA | PASS |
+| Peptide Content | Elemental Analysis (N%) | ≥ 80.0% | 86.5% | PASS |
+| Bacterial Endotoxins | LAL Gel-Clot / Kinetic | < 5.0 EU/mg | < 1.0 EU/mg | PASS |
+
+### Intended use
+
+This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.
+
+### Handling and storage
+
+Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.
+
+Storage condition: −20 °C, desiccated, protected from light. Packaging: Sealed Vial / Bulk Bottle.
+
+### Approval
+
+Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/10/05.
+
+---
+
+## Cagrilintide Certificate of Analysis
+
+- Canonical page: https://polymercoa.github.io/COA/coa/cagrilintide/
+- Original PDF: https://polymercoa.github.io/COA/pdf/cagrilintide-coa.pdf
+- Product name on certificate: Cagrilintide (AM833)
+- CAS number: 1415456-99-3
+- Batch / lot number: 2026102601
+- Document number: COA-CAG-20261028
+- Release status: Batch Analytical Release
+- Molecular formula: C194H312N54O59S2
+- Theoretical molecular weight: 4409.02 g/mol (Free Base)
+- Physical form: Lyophilized Powder
+- Manufacturing date: 2026/10/26
+- Analysis date: 2026/10/27
+- Retest date: 2026/10/28
+- Storage: −20°C, desiccated, protected from light
+- Packaging: Sealed Glass Vial / Bulk Bottle
+- Purity: 99.29% by RP-HPLC (214 nm)
+- Tests: 9/9 PASS
+- Category: Incretin & amylin
+- Mechanism / research context: Amylin receptor agonist
+
+### Analytical results
+
+| Test item | Analytical method | Specification | Result | Status |
+| --- | --- | --- | --- | --- |
+| Appearance | Visual Inspection | White to off-white lyophilized powder | White lyophilized powder | PASS |
+| Solubility | Visual / Dissolution | Clear, colorless solution in sterile water or DMSO | Clear, colorless solution | PASS |
+| Identification (MS) | ESI-MS / LC-MS | Consistent with theoretical M.W. (4409.02 ± 1.0 Da) | 4409.2 Da (Conforms) | PASS |
+| Purity (HPLC) | RP-HPLC (214 nm) | ≥ 99.0% | 99.29% | PASS |
+| Single Largest Impurity | RP-HPLC (214 nm) | ≤ 0.5% | 0.24% | PASS |
+| Water Content | Karl Fischer Titration | ≤ 5.0% | 2.8% | PASS |
+| Counter-Ion (TFA) | Ion Chromatography / HPLC | ≤ 10.0% (or Acetate Form per Lot) | 4.5% TFA | PASS |
+| Peptide Content | Elemental Analysis (N%) | ≥ 80.0% | 86.3% | PASS |
+| Bacterial Endotoxins | LAL Gel-Clot / Kinetic | < 5.0 EU/mg | < 1.0 EU/mg | PASS |
+
+### Intended use
+
+This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.
+
+### Handling and storage
+
+Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.
+
+Storage condition: −20°C, desiccated, protected from light. Packaging: Sealed Glass Vial / Bulk Bottle.
+
+### Approval
+
+Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/10/27.
+
+---
+
+## Mazdutide Certificate of Analysis
+
+- Canonical page: https://polymercoa.github.io/COA/coa/mazdutide/
+- Original PDF: https://polymercoa.github.io/COA/pdf/mazdutide-coa.pdf
+- Product name on certificate: Mazdutide (IBI362 / LY3305677)
+- CAS number: 2259884-03-0
+- Batch / lot number: 2026100501
+- Document number: COA-MAZ-20261007
+- Release status: Batch Analytical Release
+- Molecular formula: C210H322N46O67
+- Theoretical molecular weight: 4563.06 g/mol (Free Base)
+- Physical form: Lyophilized Powder
+- Manufacturing date: 2026/10/05
+- Analysis date: 2026/10/06
+- Retest date: 2026/10/07
+- Storage: −20°C, desiccated, protected from light
+- Packaging: Sealed Glass Vial / Bulk Bottle
+- Purity: 99.31% by RP-HPLC (214 nm)
+- Tests: 9/9 PASS
+- Category: Incretin & amylin
+- Mechanism / research context: GLP-1 / glucagon receptor agonist
+
+### Analytical results
+
+| Test item | Analytical method | Specification | Result | Status |
+| --- | --- | --- | --- | --- |
+| Appearance | Visual Inspection | White to off-white lyophilized powder | White lyophilized powder | PASS |
+| Solubility | Visual / Dissolution | Clear, colorless solution in sterile water or DMSO | Clear, colorless solution | PASS |
+| Identification (MS) | ESI-MS / LC-MS | Consistent with theoretical M.W. (4563.06 ± 1.0 Da) | 4563.2 Da (Conforms) | PASS |
+| Purity (HPLC) | RP-HPLC (214 nm) | ≥ 99.0% | 99.31% | PASS |
+| Single Largest Impurity | RP-HPLC (214 nm) | ≤ 0.5% | 0.25% | PASS |
+| Water Content | Karl Fischer Titration | ≤ 5.0% | 2.7% | PASS |
+| Counter-Ion (TFA) | Ion Chromatography / HPLC | ≤ 10.0% (or Acetate Form per Lot) | 4.4% TFA | PASS |
+| Peptide Content | Elemental Analysis (N%) | ≥ 80.0% | 86.4% | PASS |
+| Bacterial Endotoxins | LAL Gel-Clot / Kinetic | < 5.0 EU/mg | < 1.0 EU/mg | PASS |
+
+### Intended use
+
+This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.
+
+### Handling and storage
+
+Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.
+
+Storage condition: −20°C, desiccated, protected from light. Packaging: Sealed Glass Vial / Bulk Bottle.
+
+### Approval
+
+Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/10/06.
+
+---
+
+## Survodutide Certificate of Analysis
+
+- Canonical page: https://polymercoa.github.io/COA/coa/survodutide/
+- Original PDF: https://polymercoa.github.io/COA/pdf/survodutide-coa.pdf
+- Product name on certificate: Survodutide (BI 456906)
+- CAS number: 2805997-46-8
+- Batch / lot number: 2026092201
+- Document number: COA-SUR-20260924
+- Release status: Batch Analytical Release
+- Molecular formula: C192H289N47O61
+- Theoretical molecular weight: 4231.68 g/mol (Free Base)
+- Physical form: Lyophilized Powder
+- Manufacturing date: 2026/09/22
+- Analysis date: 2026/09/23
+- Retest date: 2026/09/24
+- Storage: −20°C, desiccated, protected from light
+- Packaging: Sealed Glass Vial / Bulk Bottle
+- Purity: 99.27% by RP-HPLC (214 nm)
+- Tests: 9/9 PASS
+- Category: Incretin & amylin
+- Mechanism / research context: GLP-1 / glucagon receptor agonist
+
+### Analytical results
+
+| Test item | Analytical method | Specification | Result | Status |
+| --- | --- | --- | --- | --- |
+| Appearance | Visual Inspection | White to off-white lyophilized powder | White lyophilized powder | PASS |
+| Solubility | Visual / Dissolution | Clear, colorless solution in sterile water or DMSO | Clear, colorless solution | PASS |
+| Identification (MS) | ESI-MS / LC-MS | Consistent with theoretical M.W. (4231.68 ± 1.0 Da) | 4231.8 Da (Conforms) | PASS |
+| Purity (HPLC) | RP-HPLC (214 nm) | ≥ 99.0% | 99.27% | PASS |
+| Single Largest Impurity | RP-HPLC (214 nm) | ≤ 0.5% | 0.26% | PASS |
+| Water Content | Karl Fischer Titration | ≤ 5.0% | 2.9% | PASS |
+| Counter-Ion (TFA) | Ion Chromatography / HPLC | ≤ 10.0% (or Acetate Form per Lot) | 4.8% TFA | PASS |
+| Peptide Content | Elemental Analysis (N%) | ≥ 80.0% | 86.1% | PASS |
+| Bacterial Endotoxins | LAL Gel-Clot / Kinetic | < 5.0 EU/mg | < 1.0 EU/mg | PASS |
+
+### Intended use
+
+This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.
+
+### Handling and storage
+
+Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.
+
+Storage condition: −20°C, desiccated, protected from light. Packaging: Sealed Glass Vial / Bulk Bottle.
+
+### Approval
+
+Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/09/23.
+
+---
+
+## Dulaglutide Certificate of Analysis
+
+- Canonical page: https://polymercoa.github.io/COA/coa/dulaglutide/
+- Original PDF: https://polymercoa.github.io/COA/pdf/dulaglutide-coa.pdf
+- Product name on certificate: Dulaglutide (LY2189265)
+- CAS number: 923950-08-7
+- Batch / lot number: 2026101201
+- Document number: COA-DUL-20261014
+- Release status: Batch Analytical Release
+- Molecular formula: C2646H4044N704O836S18
+- Theoretical molecular weight: 59669.81 g/mol (Homodimer)
+- Physical form: Lyophilized Powder
+- Manufacturing date: 2026/10/12
+- Analysis date: 2026/10/13
+- Retest date: 2026/10/14
+- Storage: −20°C, desiccated, protected from light
+- Packaging: Sealed Glass Vial / Bulk Bottle
+- Purity: 99.12% by SEC-HPLC (280 nm)
+- Tests: 9/9 PASS
+- Category: Incretin & amylin
+- Mechanism / research context: Long-acting GLP-1 receptor agonist
+
+### Analytical results
+
+| Test item | Analytical method | Specification | Result | Status |
+| --- | --- | --- | --- | --- |
+| Appearance | Visual Inspection | White to off-white lyophilized powder | White lyophilized powder | PASS |
+| Solubility | Visual / Dissolution | Clear, colorless solution in sterile water or buffer (pH 6.5) | Clear, colorless solution | PASS |
+| Identification (MS) | LC-ESI-TOF-MS | Consistent with theoretical M.W. (~59.67 kDa) | 59671.2 Da (Conforms) | PASS |
+| Purity (SEC-HPLC) | SEC-HPLC (280 nm) | ≥ 98.0% | 99.12% | PASS |
+| High M.W. Aggregates | SEC-HPLC (280 nm) | ≤ 1.0% | 0.34% | PASS |
+| Water Content | Karl Fischer Titration | ≤ 5.0% | 2.9% | PASS |
+| pH (Reconstituted) | Potentiometry | 6.0 – 7.0 | 6.5 | PASS |
+| Protein Content | UV Spectrophotometry (280 nm) | ≥ 80.0% | 85.7% | PASS |
+| Bacterial Endotoxins | LAL Gel-Clot / Kinetic | < 5.0 EU/mg | < 1.0 EU/mg | PASS |
+
+### Intended use
+
+This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.
+
+### Handling and storage
+
+Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening. Avoid vigorous vortexing to preserve dimeric fusion protein integrity. Store long-term at −20°C or below.
+
+Storage condition: −20°C, desiccated, protected from light. Packaging: Sealed Glass Vial / Bulk Bottle.
+
+### Approval
+
+Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/10/13.
+
+---
+
+## Liraglutide Certificate of Analysis
+
+- Canonical page: https://polymercoa.github.io/COA/coa/liraglutide/
+- Original PDF: https://polymercoa.github.io/COA/pdf/liraglutide-coa.pdf
+- Product name on certificate: Liraglutide (NN2211)
+- CAS number: 204656-20-2
+- Batch / lot number: 2026101901
+- Document number: COA-LIR-20261021
+- Release status: Batch Analytical Release
+- Molecular formula: C172H265N43O51
+- Theoretical molecular weight: 3751.20 g/mol (Free Base)
+- Physical form: Lyophilized Powder
+- Manufacturing date: 2026/10/19
+- Analysis date: 2026/10/20
+- Retest date: 2026/10/21
+- Storage: −20°C, desiccated, protected from light
+- Packaging: Sealed Glass Vial / Bulk Bottle
+- Purity: 99.45% by RP-HPLC (214 nm)
+- Tests: 9/9 PASS
+- Category: Incretin & amylin
+- Mechanism / research context: GLP-1 receptor agonist
+
+### Analytical results
+
+| Test item | Analytical method | Specification | Result | Status |
+| --- | --- | --- | --- | --- |
+| Appearance | Visual Inspection | White to off-white lyophilized powder | White lyophilized powder | PASS |
+| Solubility | Visual / Dissolution | Clear, colorless solution in sterile water or slightly alkaline buffer | Clear, colorless solution | PASS |
+| Identification (MS) | ESI-MS / LC-MS | Consistent with theoretical M.W. (3751.20 ± 1.0 Da) | 3751.3 Da (Conforms) | PASS |
+| Purity (HPLC) | RP-HPLC (214 nm) | ≥ 99.0% | 99.45% | PASS |
+| Single Largest Impurity | RP-HPLC (214 nm) | ≤ 0.5% | 0.18% | PASS |
+| Water Content | Karl Fischer Titration | ≤ 5.0% | 2.5% | PASS |
+| Counter-Ion (TFA) | Ion Chromatography / HPLC | ≤ 10.0% (or Acetate Form per Lot) | 4.1% TFA | PASS |
+| Peptide Content | Elemental Analysis (N%) | ≥ 80.0% | 88.2% | PASS |
+| Bacterial Endotoxins | LAL Gel-Clot / Kinetic | < 5.0 EU/mg | < 1.0 EU/mg | PASS |
+
+### Intended use
+
+This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.
+
+### Handling and storage
+
+Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.
+
+Storage condition: −20°C, desiccated, protected from light. Packaging: Sealed Glass Vial / Bulk Bottle.
+
+### Approval
+
+Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/10/20.
+
+---
+
+## AOD9604 Certificate of Analysis
+
+- Canonical page: https://polymercoa.github.io/COA/coa/aod9604/
+- Original PDF: https://polymercoa.github.io/COA/pdf/aod9604-coa.pdf
+- Product name on certificate: AOD9604 (hGH Fragment 177–191)
+- CAS number: 221231-10-3
+- Batch / lot number: 2026112001
+- Document number: COA-AOD-20261122
+- Release status: Batch Analytical Release
+- Molecular formula: C78H123N23O23S2
+- Theoretical molecular weight: 1815.12 g/mol (Free Base)
+- Physical form: Lyophilized Powder
+- Manufacturing date: 2026/11/20
+- Analysis date: 2026/11/21
+- Retest date: 2026/11/22
+- Storage: −20°C, desiccated, protected from light
+- Packaging: Sealed Glass Vial / Bulk Bottle
+- Purity: 99.43% by RP-HPLC (214 nm)
+- Tests: 9/9 PASS
+- Category: Lipolytic peptide
+- Mechanism / research context: hGH fragment · lipolytic research
+
+### Analytical results
+
+| Test item | Analytical method | Specification | Result | Status |
+| --- | --- | --- | --- | --- |
+| Appearance | Visual Inspection | White to off-white lyophilized powder | White lyophilized powder | PASS |
+| Solubility | Visual / Dissolution | Clear, colorless solution in sterile water or dilute acetic acid | Clear, colorless solution | PASS |
+| Identification (MS) | ESI-MS / LC-MS | Consistent with theoretical M.W. (1815.12 ± 1.0 Da) | 1815.3 Da (Conforms) | PASS |
+| Purity (HPLC) | RP-HPLC (214 nm) | ≥ 99.0% | 99.43% | PASS |
+| Single Largest Impurity | RP-HPLC (214 nm) | ≤ 0.5% | 0.18% | PASS |
+| Water Content | Karl Fischer Titration | ≤ 5.0% | 2.4% | PASS |
+| Counter-Ion (TFA) | Ion Chromatography / HPLC | ≤ 10.0% (or Acetate Form per Lot) | 4.2% TFA | PASS |
+| Peptide Content | Elemental Analysis (N%) | ≥ 80.0% | 87.9% | PASS |
+| Bacterial Endotoxins | LAL Gel-Clot / Kinetic | < 5.0 EU/mg | < 1.0 EU/mg | PASS |
+
+### Intended use
+
+This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.
+
+### Handling and storage
+
+Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.
+
+Storage condition: −20°C, desiccated, protected from light. Packaging: Sealed Glass Vial / Bulk Bottle.
+
+### Approval
+
+Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/11/21.
+
+---
+
+## Adipotide Certificate of Analysis
+
+- Canonical page: https://polymercoa.github.io/COA/coa/adipotide/
+- Original PDF: https://polymercoa.github.io/COA/pdf/adipotide-coa.pdf
+- Product name on certificate: Adipotide (FTPP)
+- CAS number: 859216-15-2
+- Batch / lot number: 2026112401
+- Document number: COA-ADI-20261126
+- Release status: Batch Analytical Release
+- Molecular formula: C111H208N36O28S2
+- Theoretical molecular weight: 2559.19 g/mol (Free Base)
+- Physical form: Lyophilized Powder
+- Manufacturing date: 2026/11/24
+- Analysis date: 2026/11/25
+- Retest date: 2026/11/26
+- Storage: −20°C, desiccated, protected from light
+- Packaging: Sealed Glass Vial / Bulk Bottle
+- Purity: 99.36% by RP-HPLC (214 nm)
+- Tests: 9/9 PASS
+- Category: Lipolytic peptide
+- Mechanism / research context: Adipose vasculature-targeting peptide
+
+### Analytical results
+
+| Test item | Analytical method | Specification | Result | Status |
+| --- | --- | --- | --- | --- |
+| Appearance | Visual Inspection | White to off-white lyophilized powder | White lyophilized powder | PASS |
+| Solubility | Visual / Dissolution | Clear, colorless solution in sterile water or PBS | Clear, colorless solution | PASS |
+| Identification (MS) | ESI-MS / LC-MS | Consistent with theoretical M.W. (2559.19 ± 1.0 Da) | 2559.4 Da (Conforms) | PASS |
+| Purity (HPLC) | RP-HPLC (214 nm) | ≥ 99.0% | 99.36% | PASS |
+| Single Largest Impurity | RP-HPLC (214 nm) | ≤ 0.5% | 0.21% | PASS |
+| Water Content | Karl Fischer Titration | ≤ 5.0% | 2.7% | PASS |
+| Counter-Ion (TFA) | Ion Chromatography / HPLC | ≤ 10.0% (or Acetate Form per Lot) | 4.6% TFA | PASS |
+| Peptide Content | Elemental Analysis (N%) | ≥ 80.0% | 86.8% | PASS |
+| Bacterial Endotoxins | LAL Gel-Clot / Kinetic | < 5.0 EU/mg | < 1.0 EU/mg | PASS |
+
+### Intended use
+
+This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.
+
+### Handling and storage
+
+Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.
+
+Storage condition: −20°C, desiccated, protected from light. Packaging: Sealed Glass Vial / Bulk Bottle.
+
+### Approval
+
+Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/11/25.
+
+---
+
+## 5-Amino-1MQ Certificate of Analysis
+
+- Canonical page: https://polymercoa.github.io/COA/coa/5-amino-1mq/
+- Original PDF: https://polymercoa.github.io/COA/pdf/5-amino-1mq-coa.pdf
+- Product name on certificate: 5-Amino-1MQ (Iodide Salt)
+- CAS number: 42464-96-0
+- Batch / lot number: 2026111201
+- Document number: COA-5AMQ-20261114
+- Release status: Batch Analytical Release
+- Molecular formula: C10H11IN2
+- Theoretical molecular weight: 286.11 g/mol (Cation: 159.21 g/mol)
+- Physical form: Crystalline Powder
+- Manufacturing date: 2026/11/12
+- Analysis date: 2026/11/13
+- Retest date: 2026/11/14
+- Storage: −20°C, desiccated, protected from light
+- Packaging: Amber Glass Vial / Foil Bag
+- Purity: 99.64% by RP-HPLC (254 nm)
+- Tests: 9/9 PASS
+- Category: Metabolic small molecule
+- Mechanism / research context: NNMT inhibitor · NAD⁺ modulator
+
+### Analytical results
+
+| Test item | Analytical method | Specification | Result | Status |
+| --- | --- | --- | --- | --- |
+| Appearance | Visual Inspection | Light yellow to yellow-orange crystalline powder | Yellow crystalline powder | PASS |
+| Solubility | Visual / Dissolution | Clear solution in DMSO or warm sterile water | Clear solution in DMSO | PASS |
+| Identification (MS) | ESI-MS (Positive Mode) | Consistent with [M]+ cation (159.21 ± 0.5 Da) | 159.2 Da (Conforms) | PASS |
+| Structure Confirmation | 1H-NMR (400 MHz, DMSO-d6) | Conforms to reference standard spectrum | Conforms to structure | PASS |
+| Purity (HPLC) | RP-HPLC (254 nm) | ≥ 99.0% | 99.64% | PASS |
+| Single Largest Impurity | RP-HPLC (254 nm) | ≤ 0.5% | 0.14% | PASS |
+| Water Content | Karl Fischer Titration | ≤ 1.0% | 0.32% | PASS |
+| Residue on Ignition | Gravimetric (USP <281>) | ≤ 0.2% | 0.06% | PASS |
+| Heavy Metals (as Pb) | ICP-MS | ≤ 10 ppm | < 5 ppm | PASS |
+
+### Intended use
+
+This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, NNMT enzymatic assay development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.
+
+### Handling and storage
+
+Keep tightly sealed under inert atmosphere, desiccated, and protected from direct light at −20°C for long-term stability.
+
+Storage condition: −20°C, desiccated, protected from light. Packaging: Amber Glass Vial / Foil Bag.
+
+### Approval
+
+Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/11/13.
+
+---
+
+## MOTS-c Certificate of Analysis
+
+- Canonical page: https://polymercoa.github.io/COA/coa/mots-c/
+- Original PDF: https://polymercoa.github.io/COA/pdf/mots-c-coa.pdf
+- Product name on certificate: MOTS-c (Mitochondrial-Derived Peptide)
+- CAS number: 1627580-64-6
+- Batch / lot number: 2026110201
+- Document number: COA-MOT-20261104
+- Release status: Batch Analytical Release
+- Molecular formula: C101H152N28O22S2
+- Theoretical molecular weight: 2174.60 g/mol (Free Base)
+- Physical form: Lyophilized Powder
+- Manufacturing date: 2026/11/02
+- Analysis date: 2026/11/03
+- Retest date: 2026/11/04
+- Storage: −20°C, desiccated, protected from light
+- Packaging: Sealed Glass Vial / Bulk Bottle
+- Purity: 99.48% by RP-HPLC (214 nm)
+- Tests: 9/9 PASS
+- Category: Mitochondrial peptide
+- Mechanism / research context: Mitochondrial-derived peptide · AMPK pathway
+
+### Analytical results
+
+| Test item | Analytical method | Specification | Result | Status |
+| --- | --- | --- | --- | --- |
+| Appearance | Visual Inspection | White to off-white lyophilized powder | White lyophilized powder | PASS |
+| Solubility | Visual / Dissolution | Clear, colorless solution in sterile water or DMSO | Clear, colorless solution | PASS |
+| Identification (MS) | ESI-MS / LC-MS | Consistent with theoretical M.W. (2174.60 ± 1.0 Da) | 2174.8 Da (Conforms) | PASS |
+| Purity (HPLC) | RP-HPLC (214 nm) | ≥ 99.0% | 99.48% | PASS |
+| Single Largest Impurity | RP-HPLC (214 nm) | ≤ 0.5% | 0.17% | PASS |
+| Water Content | Karl Fischer Titration | ≤ 5.0% | 2.3% | PASS |
+| Counter-Ion (TFA) | Ion Chromatography / HPLC | ≤ 10.0% (or Acetate Form per Lot) | 4.0% TFA | PASS |
+| Peptide Content | Elemental Analysis (N%) | ≥ 80.0% | 88.5% | PASS |
+| Bacterial Endotoxins | LAL Gel-Clot / Kinetic | < 5.0 EU/mg | < 1.0 EU/mg | PASS |
+
+### Intended use
+
+This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.
+
+### Handling and storage
+
+Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.
+
+Storage condition: −20°C, desiccated, protected from light. Packaging: Sealed Glass Vial / Bulk Bottle.
+
+### Approval
+
+Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/11/03.
+
+---
+
+## SS-31 Certificate of Analysis
+
+- Canonical page: https://polymercoa.github.io/COA/coa/ss-31/
+- Original PDF: https://polymercoa.github.io/COA/pdf/ss-31-coa.pdf
+- Product name on certificate: SS-31 (Elamipretide / MTP-131)
+- CAS number: 736992-21-5
+- Batch / lot number: 2026110501
+- Document number: COA-SS31-20261107
+- Release status: Batch Analytical Release
+- Molecular formula: C32H49N9O5
+- Theoretical molecular weight: 639.79 g/mol (Free Base)
+- Physical form: Lyophilized Powder
+- Manufacturing date: 2026/11/05
+- Analysis date: 2026/11/06
+- Retest date: 2026/11/07
+- Storage: −20°C, desiccated, protected from light
+- Packaging: Sealed Glass Vial / Bulk Bottle
+- Purity: 99.56% by RP-HPLC (214 nm)
+- Tests: 9/9 PASS
+- Category: Mitochondrial peptide
+- Mechanism / research context: Mitochondria-targeted antioxidant peptide
+
+### Analytical results
+
+| Test item | Analytical method | Specification | Result | Status |
+| --- | --- | --- | --- | --- |
+| Appearance | Visual Inspection | White to off-white lyophilized powder | White lyophilized powder | PASS |
+| Solubility | Visual / Dissolution | Clear, colorless solution in sterile water or PBS | Clear, colorless solution | PASS |
+| Identification (MS) | ESI-MS / LC-MS | Consistent with theoretical M.W. (639.79 ± 0.5 Da) | 639.9 Da (Conforms) | PASS |
+| Purity (HPLC) | RP-HPLC (214 nm) | ≥ 99.0% | 99.56% | PASS |
+| Single Largest Impurity | RP-HPLC (214 nm) | ≤ 0.5% | 0.15% | PASS |
+| Water Content | Karl Fischer Titration | ≤ 5.0% | 2.1% | PASS |
+| Counter-Ion (TFA) | Ion Chromatography / HPLC | ≤ 10.0% (or Acetate Form per Lot) | 3.9% TFA | PASS |
+| Peptide Content | Elemental Analysis (N%) | ≥ 80.0% | 89.1% | PASS |
+| Bacterial Endotoxins | LAL Gel-Clot / Kinetic | < 5.0 EU/mg | < 1.0 EU/mg | PASS |
+
+### Intended use
+
+This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.
+
+### Handling and storage
+
+Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.
+
+Storage condition: −20°C, desiccated, protected from light. Packaging: Sealed Glass Vial / Bulk Bottle.
+
+### Approval
+
+Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/11/06.
+
+---
+
+## AICAR Certificate of Analysis
+
+- Canonical page: https://polymercoa.github.io/COA/coa/aicar/
+- Original PDF: https://polymercoa.github.io/COA/pdf/aicar-coa.pdf
+- Product name on certificate: AICAR (Acadesine)
+- CAS number: 2627-69-2
+- Batch / lot number: 2026111601
+- Document number: COA-AIC-20261118
+- Release status: Batch Analytical Release
+- Molecular formula: C9H14N4O5
+- Theoretical molecular weight: 258.23 g/mol
+- Physical form: Crystalline Powder
+- Manufacturing date: 2026/11/16
+- Analysis date: 2026/11/17
+- Retest date: 2026/11/18
+- Storage: −20°C, desiccated, protected from light
+- Packaging: Sealed Glass Vial / Foil Bag
+- Purity: 99.72% by RP-HPLC (260 nm)
+- Tests: 9/9 PASS
+- Category: Metabolic small molecule
+- Mechanism / research context: AMPK activator
+
+### Analytical results
+
+| Test item | Analytical method | Specification | Result | Status |
+| --- | --- | --- | --- | --- |
+| Appearance | Visual Inspection | White to off-white crystalline powder | White crystalline powder | PASS |
+| Solubility | Visual / Dissolution | Clear, colorless solution in sterile water or DMSO | Clear, colorless solution | PASS |
+| Identification (MS) | ESI-MS / LC-MS | Consistent with theoretical M.W. (258.23 ± 0.5 Da) | 258.3 Da (Conforms) | PASS |
+| Structure Confirmation | 1H-NMR (400 MHz, D2O) | Conforms to reference standard spectrum | Conforms to structure | PASS |
+| Purity (HPLC) | RP-HPLC (260 nm) | ≥ 99.0% | 99.72% | PASS |
+| Single Largest Impurity | RP-HPLC (260 nm) | ≤ 0.5% | 0.11% | PASS |
+| Loss on Drying | Gravimetric (105°C) | ≤ 1.0% | 0.28% | PASS |
+| Residue on Ignition | Gravimetric (USP <281>) | ≤ 0.2% | 0.05% | PASS |
+| Heavy Metals (as Pb) | ICP-MS | ≤ 10 ppm | < 5 ppm | PASS |
+
+### Intended use
+
+This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, AMPK pathway evaluation, and in vitro scientific studies only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.
+
+### Handling and storage
+
+Equilibrate sealed container to room temperature in a desiccator prior to opening. Store long-term at −20°C, tightly sealed and protected from light.
+
+Storage condition: −20°C, desiccated, protected from light. Packaging: Sealed Glass Vial / Foil Bag.
+
+### Approval
+
+Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/11/17.
+
+---
+
+## Humanin Certificate of Analysis
+
+- Canonical page: https://polymercoa.github.io/COA/coa/humanin/
+- Original PDF: https://polymercoa.github.io/COA/pdf/humanin-coa.pdf
+- Product name on certificate: Humanin (HN)
+- CAS number: 330936-69-1
+- Batch / lot number: 2026110901
+- Document number: COA-HUM-20261111
+- Release status: Batch Analytical Release
+- Molecular formula: C119H204N34O32S2
+- Theoretical molecular weight: 2687.24 g/mol (Free Base)
+- Physical form: Lyophilized Powder
+- Manufacturing date: 2026/11/09
+- Analysis date: 2026/11/10
+- Retest date: 2026/11/11
+- Storage: −20°C, desiccated, protected from light
+- Packaging: Sealed Glass Vial / Bulk Bottle
+- Purity: 99.34% by RP-HPLC (214 nm)
+- Tests: 9/9 PASS
+- Category: Mitochondrial peptide
+- Mechanism / research context: Mitochondrial-derived peptide
+
+### Analytical results
+
+| Test item | Analytical method | Specification | Result | Status |
+| --- | --- | --- | --- | --- |
+| Appearance | Visual Inspection | White to off-white lyophilized powder | White lyophilized powder | PASS |
+| Solubility | Visual / Dissolution | Clear, colorless solution in sterile water or DMSO | Clear, colorless solution | PASS |
+| Identification (MS) | ESI-MS / LC-MS | Consistent with theoretical M.W. (2687.24 ± 1.0 Da) | 2687.4 Da (Conforms) | PASS |
+| Purity (HPLC) | RP-HPLC (214 nm) | ≥ 99.0% | 99.34% | PASS |
+| Single Largest Impurity | RP-HPLC (214 nm) | ≤ 0.5% | 0.22% | PASS |
+| Water Content | Karl Fischer Titration | ≤ 5.0% | 2.6% | PASS |
+| Counter-Ion (TFA) | Ion Chromatography / HPLC | ≤ 10.0% (or Acetate Form per Lot) | 4.3% TFA | PASS |
+| Peptide Content | Elemental Analysis (N%) | ≥ 80.0% | 87.2% | PASS |
+| Bacterial Endotoxins | LAL Gel-Clot / Kinetic | < 5.0 EU/mg | < 1.0 EU/mg | PASS |
+
+### Intended use
+
+This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.
+
+### Handling and storage
+
+Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.
+
+Storage condition: −20°C, desiccated, protected from light. Packaging: Sealed Glass Vial / Bulk Bottle.
+
+### Approval
+
+Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/11/10.
+
+---
+
+## Tesamorelin Certificate of Analysis
+
+- Canonical page: https://polymercoa.github.io/COA/coa/tesamorelin/
+- Original PDF: https://polymercoa.github.io/COA/pdf/tesamorelin-coa.pdf
+- Product name on certificate: Tesamorelin (TH9507)
+- CAS number: 218949-48-5
+- Batch / lot number: 2026112801
+- Document number: COA-TES-20261130
+- Release status: Batch Analytical Release
+- Molecular formula: C221H366N72O67S
+- Theoretical molecular weight: 5135.77 g/mol (Free Base)
+- Physical form: Lyophilized Powder
+- Manufacturing date: 2026/11/28
+- Analysis date: 2026/11/29
+- Retest date: 2026/11/30
+- Storage: −20°C, desiccated, protected from light
+- Packaging: Sealed Glass Vial / Bulk Bottle
+- Purity: 99.37% by RP-HPLC (214 nm)
+- Tests: 9/9 PASS
+- Category: Lipolytic peptide
+- Mechanism / research context: GHRH analogue
+
+### Analytical results
+
+| Test item | Analytical method | Specification | Result | Status |
+| --- | --- | --- | --- | --- |
+| Appearance | Visual Inspection | White to off-white lyophilized powder | White lyophilized powder | PASS |
+| Solubility | Visual / Dissolution | Clear, colorless solution in sterile water or mannitol buffer | Clear, colorless solution | PASS |
+| Identification (MS) | ESI-MS / LC-MS | Consistent with theoretical M.W. (5135.77 ± 1.0 Da) | 5136.0 Da (Conforms) | PASS |
+| Purity (HPLC) | RP-HPLC (214 nm) | ≥ 99.0% | 99.37% | PASS |
+| Single Largest Impurity | RP-HPLC (214 nm) | ≤ 0.5% | 0.20% | PASS |
+| Water Content | Karl Fischer Titration | ≤ 5.0% | 2.5% | PASS |
+| Counter-Ion (Acetate / TFA) | Ion Chromatography / HPLC | ≤ 10.0% (per Batch Specification) | 4.3% Acetate | PASS |
+| Peptide Content | Elemental Analysis (N%) | ≥ 80.0% | 87.4% | PASS |
+| Bacterial Endotoxins | LAL Gel-Clot / Kinetic | < 5.0 EU/mg | < 1.0 EU/mg | PASS |
+
+### Intended use
+
+This material is supplied by Shandong Polymer International Trade Co., Ltd. (POLYMER) strictly for laboratory research, analytical method development, and in vitro scientific evaluation only. Not for human or veterinary clinical, diagnostic, or therapeutic administration.
+
+### Handling and storage
+
+Equilibrate sealed vial to room temperature (15°C–25°C) in a desiccator prior to opening to prevent moisture condensation. Store long-term at −20°C or below.
+
+Storage condition: −20°C, desiccated, protected from light. Packaging: Sealed Glass Vial / Bulk Bottle.
+
+### Approval
+
+Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/11/29.
+
+---
+
+## Contact
+
+Email: info@vivalr.com  
+Phone / WhatsApp: +86 183 5417 3810  
+Address: Environmental Protection Science and Technology Park, High-Tech Zone, Jinan City, Shandong Province, China
+
+## Use
+
+For laboratory research use only. Not for human or veterinary clinical, diagnostic or therapeutic administration. The PDF is the authoritative document. This compilation is provided for accessibility, search and machine reading.

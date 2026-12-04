@@ -1,0 +1,60 @@
+# POLYMER COA
+
+> Public, batch and representative certificates of analysis for POLYMER research peptides, published by Shandong Polymer International Trade Co., Ltd. Every document is available as the original PDF and as a crawlable HTML transcript. For laboratory research use only.
+
+POLYMER COA is a static public library of 16 certificates of analysis. It is the document layer of POLYMER (vivalr.com), a supplier of research-grade metabolic, incretin and mitochondrial peptides. Each certificate records product identity, CAS number, batch number, analytical methods, specifications, measured results and release status. The library has no login or paywall.
+
+## Key facts
+
+- 16 public COA documents, one per product.
+- 16 documents: 15 marked Batch Analytical Release; Retatrutide (COA-RET-20261006) is marked Representative / Batch COA.
+- All 16 documents report 9/9 tests PASS against their printed specifications.
+- Purity range: 99.12%–99.72% by RP-HPLC or SEC-HPLC, as printed on each certificate.
+- Analysis dates: 9 September 2026 to 30 November 2026.
+- Site last updated: 4 December 2026.
+- Research use only. Not for human or veterinary use.
+
+## Start here
+
+- [COA library](https://polymercoa.github.io/COA/#library): searchable index of all 16 certificates.
+- [Quality and methods](https://polymercoa.github.io/COA/#quality): analytical methods, release status and limitations.
+- [Verify a COA](https://polymercoa.github.io/COA/#verify): batch, document, product or CAS lookup.
+- [About the library](https://polymercoa.github.io/COA/#about): provenance and editorial standard.
+- [Contact](https://polymercoa.github.io/COA/#contact): quality team email, phone and address.
+
+## Documents
+
+- [Semaglutide COA — batch 2026090801, 99.41%](https://polymercoa.github.io/COA/coa/semaglutide/) — COA-SEM-20260910; CAS 910463-68-2; RP-HPLC (214 nm); 9/9 PASS.
+- [Tirzepatide COA — batch 2026091401, 99.38%](https://polymercoa.github.io/COA/coa/tirzepatide/) — COA-TIR-20260916; CAS 2023788-19-2; RP-HPLC (214 nm); 9/9 PASS.
+- [Retatrutide COA — batch 2026100101, 99.32%](https://polymercoa.github.io/COA/coa/retatrutide/) — COA-RET-20261006; CAS 2381089-83-2; RP-HPLC (214 nm); 9/9 PASS.
+- [Cagrilintide COA — batch 2026102601, 99.29%](https://polymercoa.github.io/COA/coa/cagrilintide/) — COA-CAG-20261028; CAS 1415456-99-3; RP-HPLC (214 nm); 9/9 PASS.
+- [Mazdutide COA — batch 2026100501, 99.31%](https://polymercoa.github.io/COA/coa/mazdutide/) — COA-MAZ-20261007; CAS 2259884-03-0; RP-HPLC (214 nm); 9/9 PASS.
+- [Survodutide COA — batch 2026092201, 99.27%](https://polymercoa.github.io/COA/coa/survodutide/) — COA-SUR-20260924; CAS 2805997-46-8; RP-HPLC (214 nm); 9/9 PASS.
+- [Dulaglutide COA — batch 2026101201, 99.12%](https://polymercoa.github.io/COA/coa/dulaglutide/) — COA-DUL-20261014; CAS 923950-08-7; SEC-HPLC (280 nm); 9/9 PASS.
+- [Liraglutide COA — batch 2026101901, 99.45%](https://polymercoa.github.io/COA/coa/liraglutide/) — COA-LIR-20261021; CAS 204656-20-2; RP-HPLC (214 nm); 9/9 PASS.
+- [AOD9604 COA — batch 2026112001, 99.43%](https://polymercoa.github.io/COA/coa/aod9604/) — COA-AOD-20261122; CAS 221231-10-3; RP-HPLC (214 nm); 9/9 PASS.
+- [Adipotide COA — batch 2026112401, 99.36%](https://polymercoa.github.io/COA/coa/adipotide/) — COA-ADI-20261126; CAS 859216-15-2; RP-HPLC (214 nm); 9/9 PASS.
+- [5-Amino-1MQ COA — batch 2026111201, 99.64%](https://polymercoa.github.io/COA/coa/5-amino-1mq/) — COA-5AMQ-20261114; CAS 42464-96-0; RP-HPLC (254 nm); 9/9 PASS.
+- [MOTS-c COA — batch 2026110201, 99.48%](https://polymercoa.github.io/COA/coa/mots-c/) — COA-MOT-20261104; CAS 1627580-64-6; RP-HPLC (214 nm); 9/9 PASS.
+- [SS-31 COA — batch 2026110501, 99.56%](https://polymercoa.github.io/COA/coa/ss-31/) — COA-SS31-20261107; CAS 736992-21-5; RP-HPLC (214 nm); 9/9 PASS.
+- [AICAR COA — batch 2026111601, 99.72%](https://polymercoa.github.io/COA/coa/aicar/) — COA-AIC-20261118; CAS 2627-69-2; RP-HPLC (260 nm); 9/9 PASS.
+- [Humanin COA — batch 2026110901, 99.34%](https://polymercoa.github.io/COA/coa/humanin/) — COA-HUM-20261111; CAS 330936-69-1; RP-HPLC (214 nm); 9/9 PASS.
+- [Tesamorelin COA — batch 2026112801, 99.37%](https://polymercoa.github.io/COA/coa/tesamorelin/) — COA-TES-20261130; CAS 218949-48-5; RP-HPLC (214 nm); 9/9 PASS.
+
+## Machine-readable data
+
+- [COA index (JSON)](https://polymercoa.github.io/COA/data/coas.json): every product, CAS, batch, document number, purity, method and test result.
+- [COA index (CSV)](https://polymercoa.github.io/COA/data/coas.csv): the same index for spreadsheets.
+- [Full-text library](https://polymercoa.github.io/COA/llms-full.txt): all certificate tables and handling notes in one Markdown file.
+- [Sitemap](https://polymercoa.github.io/COA/sitemap.xml) and [Atom feed](https://polymercoa.github.io/COA/feed.xml).
+
+## Contact
+
+- Email: info@vivalr.com
+- Phone / WhatsApp: +86 183 5417 3810
+- Address: Environmental Protection Science and Technology Park, High-Tech Zone, Jinan City, Shandong Province, China
+- Official supplier site: https://vivalr.com/
+
+## Use and citation
+
+Crawling and indexing are permitted. When quoting a certificate, cite the product, batch number, document number and canonical page URL. The PDF is the authoritative document; the HTML transcript is a reading aid. Nothing in this library is medical advice or an authorization for human or veterinary use.
