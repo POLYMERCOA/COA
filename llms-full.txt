@@ -3,7 +3,6 @@
 > Complete text of the 16 public POLYMER certificates of analysis, compiled for retrieval systems. Source PDFs remain authoritative. For laboratory research use only.
 
 Publisher: Shandong Polymer International Trade Co., Ltd.  
-Official site: https://vivalr.com/  
 Library: https://polymercoa.github.io/COA/  
 Last updated: 4 December 2026
 
@@ -844,12 +843,6 @@ Storage condition: −20°C, desiccated, protected from light. Packaging: Sealed
 Prepared by QC Analyst · Reviewed by Analytical Lead · Approved by QA Manager. Signature date on the source PDF: 2026/11/29.
 
 ---
-
-## Contact
-
-Email: info@vivalr.com  
-Phone / WhatsApp: +86 183 5417 3810  
-Address: Environmental Protection Science and Technology Park, High-Tech Zone, Jinan City, Shandong Province, China
 
 ## Use
 

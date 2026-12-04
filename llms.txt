@@ -2,7 +2,7 @@
 
 > Public, batch and representative certificates of analysis for POLYMER research peptides, published by Shandong Polymer International Trade Co., Ltd. Every document is available as the original PDF and as a crawlable HTML transcript. For laboratory research use only.
 
-POLYMER COA is a static public library of 16 certificates of analysis. It is the document layer of POLYMER (vivalr.com), a supplier of research-grade metabolic, incretin and mitochondrial peptides. Each certificate records product identity, CAS number, batch number, analytical methods, specifications, measured results and release status. The library has no login or paywall.
+POLYMER COA is a static public library of 16 certificates of analysis. It is the public document layer for POLYMER research peptides. Each certificate records product identity, CAS number, batch number, analytical methods, specifications, measured results and release status. The library has no login or paywall.
 
 ## Key facts
 
@@ -20,7 +20,6 @@ POLYMER COA is a static public library of 16 certificates of analysis. It is the
 - [Quality and methods](https://polymercoa.github.io/COA/#quality): analytical methods, release status and limitations.
 - [Verify a COA](https://polymercoa.github.io/COA/#verify): batch, document, product or CAS lookup.
 - [About the library](https://polymercoa.github.io/COA/#about): provenance and editorial standard.
-- [Contact](https://polymercoa.github.io/COA/#contact): quality team email, phone and address.
 
 ## Documents
 
@@ -47,13 +46,6 @@ POLYMER COA is a static public library of 16 certificates of analysis. It is the
 - [COA index (CSV)](https://polymercoa.github.io/COA/data/coas.csv): the same index for spreadsheets.
 - [Full-text library](https://polymercoa.github.io/COA/llms-full.txt): all certificate tables and handling notes in one Markdown file.
 - [Sitemap](https://polymercoa.github.io/COA/sitemap.xml) and [Atom feed](https://polymercoa.github.io/COA/feed.xml).
-
-## Contact
-
-- Email: info@vivalr.com
-- Phone / WhatsApp: +86 183 5417 3810
-- Address: Environmental Protection Science and Technology Park, High-Tech Zone, Jinan City, Shandong Province, China
-- Official supplier site: https://vivalr.com/
 
 ## Use and citation
 

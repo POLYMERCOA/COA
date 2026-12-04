@@ -161,7 +161,7 @@
         records = [];
         if (result) {
           result.classList.add("is-visible");
-          result.innerHTML = `<div class="verify-result-card"><h3>Lookup unavailable</h3><p>The COA index could not be loaded. You can still <a href="${root}coa/">browse the full library</a> or contact <a href="mailto:info@vivalr.com">info@vivalr.com</a>.</p></div>`;
+          result.innerHTML = `<div class="verify-result-card"><h3>Lookup unavailable</h3><p>The COA index could not be loaded. You can still <a href="${root}#library">browse the full library</a>.</p></div>`;
         }
       } finally {
         loading = false;
@@ -174,8 +174,7 @@
       result.classList.add("is-visible");
       result.innerHTML = `<div class="verify-result-card">
         <div class="result-top"><h3>No match in the public library</h3><span class="pill pill-rep">Not found</span></div>
-        <p class="mt-16">No public certificate matched <strong>${escapeHtml(query)}</strong>. Check the batch number and document number, or <a href="${root}coa/">browse all 16 documents</a>.</p>
-        <div class="result-actions mt-16"><a class="btn btn-primary btn-sm" href="mailto:info@vivalr.com?subject=COA%20verification%20request">Ask the quality team</a></div>
+        <p class="mt-16">No public certificate matched <strong>${escapeHtml(query)}</strong>. Check the batch number and document number, or <a href="${root}#library">browse all 16 documents</a>.</p>
       </div>`;
     };
 

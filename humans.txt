@@ -2,9 +2,6 @@
   Organisation: Shandong Polymer International Trade Co., Ltd.
   Brand: POLYMER
   Quality: Quality Control & Analytical Testing Laboratory
-  Location: Jinan, Shandong, China
-  Contact: info@vivalr.com
-  Website: https://vivalr.com/
 
 /* SITE */
   Name: POLYMER COA

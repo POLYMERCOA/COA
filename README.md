@@ -10,7 +10,7 @@ This repository publishes 16 certificate-of-analysis (COA) documents from Shando
 
 ## What is here
 
-- One [home page](https://polymercoa.github.io/COA/#library) with the full searchable COA library, quality notes, batch verifier, FAQ and contact details.
+- One [home page](https://polymercoa.github.io/COA/#library) with the full searchable COA library, quality notes, batch verifier and FAQ.
 - One [certificate page](https://polymercoa.github.io/COA/coa/semaglutide/) per product, including the full analytical table and a PDF viewer.
 - Machine-readable files: [JSON](https://polymercoa.github.io/COA/data/coas.json), [CSV](https://polymercoa.github.io/COA/data/coas.csv), [llms.txt](https://polymercoa.github.io/COA/llms.txt), [llms-full.txt](https://polymercoa.github.io/COA/llms-full.txt), [sitemap](https://polymercoa.github.io/COA/sitemap.xml) and [Atom feed](https://polymercoa.github.io/COA/feed.xml).
 
@@ -50,7 +50,7 @@ All 16 documents report 9/9 tests PASS against their printed specifications. Fif
 ## Structure
 
 ```
-/                     home: searchable index, quality notes, verifier, FAQ, contact
+/                     home: searchable index, quality notes, verifier, FAQ
 /coa/<product>/       certificate page + PDF viewer + transcript
 /404.html             not-found page
 /pdf/                 original PDFs (clean filenames)
@@ -60,13 +60,6 @@ All 16 documents report 9/9 tests PASS against their printed specifications. Fif
 
 ## Source and corrections
 
-The PDF is the authoritative document. The HTML transcript is generated from the PDF text and checked against the rendered page-one preview. If you find a discrepancy, email [info@vivalr.com](mailto:info@vivalr.com) with the product, document number and the field that differs.
+The PDF is the authoritative document. The HTML transcript is generated from the PDF text and checked against the rendered page-one preview. If a transcript and a PDF differ, the PDF controls.
 
-## Contact
-
-- Email: [info@vivalr.com](mailto:info@vivalr.com)
-- Phone / WhatsApp: [+86 183 5417 3810](tel:+8618354173810)
-- Address: Environmental Protection Science and Technology Park, High-Tech Zone, Jinan City, Shandong Province, China
-- Official supplier site: [https://vivalr.com/](https://vivalr.com/)
-
-© 2026 Shandong Polymer International Trade Co., Ltd. All rights reserved. Site content is published for research documentation and verification; the documents are not medical advice or an authorization for human or veterinary use.
+© 2026 Shandong Polymer International Trade Co., Ltd. All rights reserved. Site content is published for research documentation and sharing; the documents are not medical advice or an authorization for human or veterinary use.

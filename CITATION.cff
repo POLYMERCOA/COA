@@ -4,10 +4,9 @@ title: "POLYMER COA — Public Certificate of Analysis Library"
 type: dataset
 authors:
   - name: "Shandong Polymer International Trade Co., Ltd. (POLYMER)"
-    website: "https://vivalr.com/"
 date-released: 2026-12-04
 url: "https://polymercoa.github.io/COA/"
-abstract: "A public library of 16 batch-level certificates of analysis for POLYMER research peptides, with original PDFs, HTML transcripts and a machine-readable index."
+abstract: "A public library of 16 certificates of analysis for POLYMER research peptides, with original PDFs, HTML transcripts and a machine-readable index."
 keywords:
   - certificate of analysis
   - COA

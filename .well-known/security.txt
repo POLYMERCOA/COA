@@ -1,4 +1,0 @@
-Contact: mailto:info@vivalr.com
-Expires: 2027-12-31T00:00:00.000Z
-Preferred-Languages: en, zh
-Canonical: https://polymercoa.github.io/COA/.well-known/security.txt

@@ -10,4 +10,3 @@ Sitemap: https://polymercoa.github.io/COA/sitemap.xml
 LLMs: https://polymercoa.github.io/COA/llms.txt
 Full text: https://polymercoa.github.io/COA/llms-full.txt
 Data: https://polymercoa.github.io/COA/data/coas.json
-Contact: mailto:info@vivalr.com
