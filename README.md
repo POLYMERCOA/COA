@@ -44,6 +44,7 @@ All 16 documents report 9/9 tests PASS against their printed specifications. Fif
 - Full HTML transcripts of the PDF identification and analytical tables, not only embedded PDFs.
 - `robots.txt` allows general and AI crawlers; `llms.txt` and `llms-full.txt` provide retrieval-ready summaries.
 - XML sitemap with image entries; Atom feed; stable trailing-slash URLs.
+- An IndexNow key is published for Bing, Yandex and other participating engines.
 - No cookies, analytics, paywall or login.
 
 ## Structure
